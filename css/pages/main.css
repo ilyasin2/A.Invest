@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+}
+
+.content {
+    background-image: url("/img/pages/main/fone.png");
+    height: 971px;
+}
+
+.main-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 63px 20px 40px;
+    box-sizing: border-box;
+}
+
+.main-city-container {
+    display: flex;
+}
+
+.main-city {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2px 2px 2px 15px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50px;
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 15px;
+    line-height: 110%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+}
+
+.main-city:nth-child(2) {
+   margin: 0 2px;
+}
+
+.main-city svg {
+    margin-left: 10px;
+}
+
+.main-title h1 {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 120px;
+    line-height: 100%;
+    letter-spacing: -0.07em;
+    color: #E6E6E6;
+    margin: 0;
+    position: relative;
+}
+
+.btn-main {
+    margin-left: 75px;
+    width: 257px;
+    height: 58px;
+    background: #DB880E;
+    border-radius: 50px;
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    border: none;
+    cursor: pointer;
+    position: absolute;
+    top: 52px;
+}
+
+.btn-main:hover {
+    background: rgba(219, 136, 14, 0.9);
+}
+
+.main-statistics {
+    margin-top: 195px;
+    display: flex;
+    padding-top: 27px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+
+}
+
+.main-statistics-level-text {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: #FFFFFF;
+}
+
+.main-statistics-level-text svg {
+    margin-right: 14px;
+}
+
+.main-statistics-level-title {
+    display: flex;
+    margin-top: 16px;
+}
+
+.main-statistics-level-title.s1 {
+    align-items: flex-end;
+}
+
+.main-statistics-level:nth-child(1) {
+    padding-right: 245px;
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.main-statistics-level:nth-child(2) {
+    padding-right: 142px;
+    padding-left: 20px;
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.main-statistics-level:nth-child(3) {
+    padding-left: 20px;
+}
+
+.main-statistics-level-number {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 200px;
+    line-height: 90%;
+    letter-spacing: -0.11em;
+    color: #E6E6E6;
+    height: 165px;
+}
+
+.main-statistics-level-num {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 35px;
+    line-height: 110%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    margin-left: 10px;
+}
+
+.main-statistics-level-nums {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 60px;
+    line-height: 80%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    margin-left: 10px;
+}
