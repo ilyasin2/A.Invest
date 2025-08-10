@@ -12,3 +12,48 @@
     font-family: 'Inter-Regular';
     src: url("../assets/fonts/Inter-Regular.otf");
 }
+
+@font-face {
+    font-family: 'Inter-Light';
+    src: url("../assets/fonts/Inter-Light.otf");
+}
+
+/*Кнопка "Наверх"*/
+.scroll-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    height: 80px;
+    width: 80px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 9999;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.scroll-to-top.show {
+    opacity: 1;
+    display: block;
+}
+
+/*Adaptive*/
+@media screen and (max-width: 1250px) {
+    .scroll-to-top svg {
+        height: 50px;
+        width: 50px;
+    }
+
+    .scroll-to-top {
+        bottom: 0;
+        right: 20px;
+    }
+}
+
+/*580-767*/
+@media screen and (max-width: 767px) {
+    .scroll-to-top {
+        right: 0;
+    }
+}
