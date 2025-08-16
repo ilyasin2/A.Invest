@@ -1,0 +1,436 @@
+body {
+    margin: 0;
+    background: #080808;
+}
+
+.investment-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 121px 20px 85px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.investment-title {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 119px;
+    line-height: 85%;
+    text-align: center;
+    letter-spacing: -0.07em;
+    color: #E6E6E6;
+    margin-bottom: 40px;
+}
+
+.investment-text {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 35px;
+    line-height: 130%;
+    text-align: center;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    margin-bottom: 70px;
+}
+
+.investment-text span {
+    color: #DB880E;
+}
+
+.investment-box {
+    position: relative;
+    margin-bottom: 50px;
+    z-index: 10;
+}
+
+.investment-snake {
+    position: absolute;
+    top: 92px;
+    left: 56px;
+}
+
+.investment-description {
+    display: flex;
+}
+
+.investment-description-block {
+    margin-left: 221px;
+    z-index: 10;
+}
+
+.investment-description-text {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: #FFFFFF;
+    max-width: 132px;
+}
+
+.investment-description-block.first {
+    margin-top: 15px;
+}
+
+.investment-description-block:first-child {
+    margin-left: 0;
+}
+
+.investment-description-block.last {
+    margin-top: -20px;
+}
+
+.investment-description-number {
+    margin-top: 20px;
+
+}
+
+.investment-description.two {
+    margin-top: 60px;
+    margin-left: 353px;
+}
+
+.investment-description-block.five {
+    margin-left: 244px;
+}
+
+.investment-titleH {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 400px;
+    line-height: 110%;
+    letter-spacing: -0.08em;
+    color: rgba(255, 255, 255, 0.1);
+    height: 450px;
+    margin-left: -18px;
+    z-index: 10;
+}
+
+.investment-price {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px 110px;
+    box-sizing: border-box;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    position: relative;
+}
+
+.investment-sweet {
+    position: absolute;
+    top: -1092px;
+    right: 0;
+}
+
+.investment-price-text {
+    padding-top: 25px;
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: rgba(255, 255, 255, 0.5);
+    margin-right: 706px;
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+    box-sizing: border-box;
+    margin-bottom: 40px;
+}
+
+.investment-price-title {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 45px;
+    line-height: 110%;
+    text-align: center;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+}
+
+.investment-price-box {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 46px;
+}
+
+.investment-price-block {
+    width: 699px;
+    height: 450px;
+    background: rgba(237, 238, 240, 0.15);
+    border-radius: 20px;
+    padding: 40px;
+    box-sizing: border-box;
+    cursor: pointer;
+    z-index: 10;
+    transition: transform 0.3s ease;
+}
+
+.investment-price-block:hover {
+    transform: scale(1.006);
+    background: rgba(237, 238, 240, 0.2);
+}
+
+
+.investment-price-block a {
+    text-decoration: none;
+}
+
+.investment-price-list {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.investment-price-block-title {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 35px;
+    line-height: 130%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+}
+
+
+.investment-price-block-title svg {
+    margin-left: 12px;
+
+}
+
+.investment-price-block-texts {
+    max-width: 296px;
+}
+
+.investment-price-block-text {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: #FFFFFF;
+    margin-bottom: 20px;
+}
+
+.investment-price-block-text2 {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.investment-price-action {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-top: 76px;
+}
+
+.investment-price-action-text {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+}
+
+.investment-price-action-text svg {
+    margin-left: 20px;
+}
+
+.investment-price-action-number {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 200px;
+    line-height: 110%;
+    letter-spacing: -0.11em;
+    color: rgba(255, 255, 255, 0.1);
+    height: 185px;
+}
+
+.investment-consultation-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px 150px;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.investment-consultation-text {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 40px;
+}
+
+.investment-consultation-list {
+    display: flex;
+    align-items: flex-end;
+}
+
+
+.investment-consultation-title {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 35px;
+    line-height: 130%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    max-width: 676px;
+}
+
+.investment-consultation-title svg {
+    margin-bottom: -5px;
+}
+
+.investment-consultation-action {
+    display: flex;
+    align-items: center;
+    margin-left: 34px;
+}
+
+.investment-consultation-action a {
+    text-decoration: none;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+.btn-investment-consultation-action {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 361px;
+    height: 58px;
+    background: #DB880E;
+    border-radius: 50px;
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+.btn-investment-consultation-action svg {
+    margin-left: 10px;
+}
+
+.btn-investment-consultation-action:hover {
+    background: rgba(219, 136, 14, 0.9);
+}
+
+.investment-consultation-action-text {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: rgba(255, 255, 255, 0.5);
+    max-width: 160px;
+}
+
+.investment-consultation-action-text svg {
+    margin-left: 4px;
+}
+
+.investment-consultation-titleH {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 400px;
+    line-height: 110%;
+    letter-spacing: -0.08em;
+    color: rgba(255, 255, 255, 0.1);
+    height: 368px;
+    margin-top: 40px;
+}
+
+.rules-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px 22px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.rules-text {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 40px;
+    z-index: 10;
+}
+
+.rules-box {
+    display: flex;
+    justify-content: space-between;
+    z-index: 10;
+}
+
+.rules-list {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: center;
+}
+
+.rules-title {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 45px;
+    line-height: 110%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    max-width: 663px;
+    z-index: 10;
+}
+
+.rules-number {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 395px;
+    line-height: 110%;
+    letter-spacing: -0.05em;
+    color: rgba(255, 255, 255, 0.1);
+    width: 338px;
+    margin-top: -75px;
+    z-index: 10;
+}
+
+.rules-block {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.rules-reasons {
+    display: flex;
+}
+
+.rules-icon {
+    margin-bottom: 15px;
+}
+
+.rules-reason-text {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: rgba(255, 255, 255, 0.5);
+    max-width: 214px;
+    margin-top: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.rules-reason-text:nth-child(2) {
+    margin: 0 10px;
+}
+
+.rules-block-title {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 35px;
+    line-height: 130%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    margin-top: 60px;
+    max-width: 693px;
+}
+
+.rules-block-title span {
+    color: #DB880E;
+}
+
+.rules-sweet {
+    position: absolute;
+    top: -420px;
+    left: 0;
+}

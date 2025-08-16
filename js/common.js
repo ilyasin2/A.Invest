@@ -194,6 +194,18 @@ document.addEventListener('DOMContentLoaded', function () {
         scrollToTopBtn.classList.add('show');
     }
 
+
+    //плавный скролл до якорных ссылок
+    $(document).on('click', 'a[href^="#"]', function (event) {
+        event.preventDefault();
+
+        $('html, body').animate({
+            scrollTop: $($.attr(this, 'href')).offset().top
+        }, 1000);
+        window.history.pushState({}, '', this.href);
+    });
+
+
 //
 // //плавная прокрутка ссылок
 //     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -210,4 +222,5 @@ document.addEventListener('DOMContentLoaded', function () {
         mobile: true,
         live: true
     }).init();
+
 });

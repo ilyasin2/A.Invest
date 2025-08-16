@@ -66,6 +66,10 @@
     position: relative;
 }
 
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
 .dropdown-toggle {
     display: flex;
     align-items: baseline;
