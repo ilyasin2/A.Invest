@@ -3,8 +3,7 @@ body {
 }
 
 .content {
-    background-image: url("/img/pages/main/fone.png");
-    /*height: 971px;*/
+    background-image: url("../../img/pages/main/fone.png");
     background-position: center;
     background-size: cover;
 }
@@ -14,6 +13,7 @@ body {
     margin: 0 auto;
     padding: 121px 20px 40px;
     box-sizing: border-box;
+    position: relative;
 }
 
 .main-city-container {
@@ -49,14 +49,28 @@ body {
     line-height: 100%;
     letter-spacing: -0.07em;
     color: #E6E6E6;
-    margin: 0;
+    margin: 0 0 0 -7px;
     position: relative;
 }
 
-.btn-main {
-    margin-left: 75px;
-    width: 257px;
+.main-action {
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: 200px;
+    right: 460px;
+}
+
+.main-action a, .descriptions-action a {
+    width: 245px;
     height: 58px;
+    text-decoration: none;
+}
+
+.btn-main, .btn-description {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     background: #DB880E;
     border-radius: 50px;
     font-family: 'Inter-SemiBold', sans-serif;
@@ -64,10 +78,10 @@ body {
     line-height: 120%;
     text-transform: uppercase;
     color: #FFFFFF;
-    border: none;
     cursor: pointer;
-    position: absolute;
-    top: 52px;
+    border: none;
+    z-index: 10;
+    margin-left: 75px;
 }
 
 .btn-main svg {
@@ -92,6 +106,8 @@ body {
     line-height: 120%;
     letter-spacing: -0.02em;
     color: #FFFFFF;
+    position: relative;
+    z-index: 10;
 }
 
 .main-statistics-level-text svg {
@@ -131,6 +147,7 @@ body {
     height: 165px;
     font-feature-settings: 'tnum' on;
     font-variant-numeric: tabular-nums;
+    z-index: 10;
 }
 
 .main-statistics-level-num {
@@ -159,16 +176,14 @@ body {
     position: relative;
     max-width: 1440px;
     margin: 0 auto;
-    padding: 97px 20px 0;
+    padding: 97px 20px 300px;
     box-sizing: border-box;
 }
 
-.description-circle svg {
+.description-circle {
     position: absolute;
-    top: -100px;
+    top: -500px;
     left: 0;
-    z-index: 10;
-    height: 1052px;
 }
 
 .description-text {
@@ -178,6 +193,8 @@ body {
     letter-spacing: -0.02em;
     color: rgba(255, 255, 255, 0.5);
     margin-bottom: 40px;
+    z-index: 10;
+    position: relative;
 }
 
 .descriptions-blocks {
@@ -192,6 +209,7 @@ body {
     letter-spacing: -0.05em;
     color: #FFFFFF;
     max-width: 656px;
+    z-index: 10;
 }
 
 .descriptions-steps {
@@ -238,21 +256,6 @@ body {
     margin-top: 40px;
 }
 
-.btn-description {
-    width: 245px;
-    height: 58px;
-    background: #DB880E;
-    border-radius: 50px;
-    font-family: 'Inter-SemiBold', sans-serif;
-    font-size: 15px;
-    line-height: 120%;
-    text-transform: uppercase;
-    color: #FFFFFF;
-    cursor: pointer;
-    border: none;
-    z-index: 10;
-}
-
 .btn-description:hover {
     background: rgba(219, 136, 14, 0.9);
 }
@@ -277,14 +280,17 @@ body {
 
 .description-title {
     font-family: 'Inter-Regular', sans-serif;
-    font-size: 490px;
+    font-size: 520px;
+    margin-left: -30px;
     line-height: 110%;
     letter-spacing: -0.08em;
     color: rgba(255, 255, 255, 0.1);
-    max-width: 1440px;
+    max-width: 1520px;
     margin-top: -170px;
     height: 450px;
-
+    position: absolute;
+    z-index: 9;
+    left: 0;
 }
 
 .advantages {
@@ -351,6 +357,7 @@ body {
     box-sizing: border-box;
     height: 348px;
     width: 348px;
+    z-index: 10;
 }
 
 .advantages-box-title {
@@ -382,6 +389,12 @@ body {
     letter-spacing: -0.11em;
     color: rgba(255, 255, 255, 0.1);
     text-align: right;
+}
+
+.advantages-sweet {
+    position: absolute;
+    bottom: -260px;
+    right: 0;
 }
 
 .income {
@@ -442,6 +455,7 @@ body {
     color: #FFFFFF;
     max-width: 415px;
     margin-top: 20px;
+    z-index: 10;
 }
 
 .income-box {
@@ -454,6 +468,507 @@ body {
     display: flex;
     height: 445px;
 }
+
+.services {
+    background: #080808;
+}
+
+.services-container {
+    position: relative;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px 120px;
+    box-sizing: border-box;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+}
+
+.services-sweet {
+    position: absolute;
+    top: -500px;
+    left: 0;
+}
+
+.services-text {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: rgba(255, 255, 255, 0.5);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 20px 587px 0 0;
+    max-width: 114px;
+    position: relative;
+    z-index: 10;
+}
+
+.services-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.services-title {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 45px;
+    line-height: 110%;
+    text-align: center;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    margin: 40px 0;
+    max-width: 695px;
+    z-index: 10;
+}
+
+.services-title svg, .services-title-description svg {
+    margin-bottom: -5px;
+}
+
+.services-title-description {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 35px;
+    line-height: 130%;
+    text-align: center;
+    letter-spacing: -0.05em;
+    color: #EAEAEA;
+    max-width: 1068px;
+    z-index: 10;
+}
+
+.services-block {
+    display: flex;
+    justify-content: center;
+    margin-top: 210px;
+}
+
+.services-box {
+    width: 466px;
+    height: 432px;
+    background: rgba(237, 238, 240, 0.15);
+    border-radius: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.services-box:nth-child(2) {
+    margin: 0 2px;
+}
+
+.services-box-title {
+    padding: 2px 2px 2px 15px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50px;
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 15px;
+    line-height: 110%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    width: 91px;
+    height: 28px;
+    box-sizing: border-box;
+}
+
+.services-box-title svg {
+    margin-left: 10px;
+}
+
+.services-box-text {
+    margin-top: 27px;
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 25px;
+    line-height: 110%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    max-width: 276px;
+}
+
+.services-box-number {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 200px;
+    line-height: 110%;
+    letter-spacing: -0.05em;
+    color: rgba(255, 255, 255, 0.1);
+    text-align: right;
+    height: 183px;
+}
+
+.projects {
+    background: #080808;
+}
+
+.projects-container {
+    position: relative;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px 120px;
+    box-sizing: border-box;
+}
+
+.projects-text {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 12px;
+}
+
+.projects-title {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 45px;
+    line-height: 110%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    margin-bottom: 48px;
+}
+
+.case {
+    display: flex !important;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.case-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 699px;
+}
+
+.case-action {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.case-list {
+    display: flex;
+}
+
+.case-list-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.case1 {
+    background: url("../../img/pages/main/mytishchi-lite.jpg");
+    background-size: 100%;
+    height: 442px;
+    border-radius: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.case2 {
+    background: url("../../img/pages/main/spring.jpg");
+    background-size: 100%;
+    height: 442px;
+    border-radius: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.case3 {
+    background: url("../../img/pages/main/mood.jpg");
+    background-size: 100%;
+    height: 442px;
+    border-radius: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.case4 {
+    background: url("../../img/pages/main/pirogovskaya-riviera.jpg");
+    background-size: 100%;
+    height: 442px;
+    border-radius: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.case5 {
+    background: url("../../img/pages/main/mytishchi-lite2.jpg");
+    background-size: 100%;
+    height: 442px;
+    border-radius: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.case6 {
+    background: url("../../img/pages/main/tricolor.jpg");
+    background-size: 100%;
+    height: 442px;
+    border-radius: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.projects-slick .slick-slide {
+    width: 699px;
+    margin-right: 2px;
+}
+
+.projects-slick .slick-prev:before {
+    content: url(../../img/pages/main/arrow-left.png);
+}
+
+.projects-slick .slick-next:before {
+    content: url(../../img/pages/main/arrow-right.png);
+}
+
+.projects-slick .slick-prev, .projects-slick .slick-next {
+    top: -10%;
+}
+
+.projects-slick .slick-prev {
+    left: calc(100% - 85px);
+}
+
+.projects-slick .slick-next {
+    right: calc(10% - 125px);
+}
+
+.case-city {
+    padding: 2px 2px 2px 15px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50px;
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 15px;
+    line-height: 110%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    width: 110px;
+    height: 28px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+}
+
+.case-city.april {
+    width: 131px;
+}
+
+.case-city.mytishchi {
+    width: 118px;
+}
+
+.case-city svg {
+    margin-left: 16px;
+}
+
+.case-price {
+    width: 136px;
+    height: 28px;
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 15px;
+    line-height: 110%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    padding: 2px 2px 2px 15px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50px;
+}
+
+.case-price svg, .case-time svg {
+    margin-left: 14px;
+}
+
+.case-time {
+    padding: 2px 2px 2px 15px;
+    width: 118px;
+    height: 28px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50px;
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 15px;
+    line-height: 110%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    margin-left: 2px;
+}
+
+.case-title {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 25px;
+    line-height: 110%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+}
+
+
+.projects-slick .slick-dots {
+    bottom: 40px;
+}
+
+.projects-slick .slick-dots {
+    position: relative;
+    bottom: 0;
+    margin-top: 30px;
+    display: flex !important;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    max-width: 1440px;
+    width: 100%;
+}
+
+.projects-slick .slick-dots li {
+    margin: 5px 0 0;
+    max-width: 1440px;
+    width: 100%;
+    height: 20px;
+
+}
+
+.projects-slick .slick-dots li button {
+    width: 100%;
+    height: 3px;
+    padding: 0;
+    background: #FFFFFF;
+    border: none;
+    border-radius: 0;
+    opacity: 0.5;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    margin-right: 50px;
+}
+
+.projects-slick .slick-dots li.slick-active button {
+    background: #DB880E;
+    opacity: 1;
+}
+
+.projects-slick .slick-dots li button:before {
+    display: none;
+}
+
+.projects-action {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.btn-projects, .btn-news {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 30px;
+    background: #DB880E;
+    border-radius: 50px;
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    text-transform: uppercase;
+    text-align: center;
+    color: #FFFFFF;
+    border: none;
+    cursor: pointer;
+    width: 273px;
+    height: 58px;
+    z-index: 10;
+    position: relative;
+}
+
+.btn-projects svg {
+    margin-left: 10px;
+}
+
+.btn-projects:hover, .btn-news:hover {
+    background: rgba(219, 136, 14, 0.9);
+}
+
+.news {
+    background: #080808;
+}
+
+.news-container {
+    position: relative;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px 150px;
+    box-sizing: border-box;
+}
+
+.news-list {
+    display: flex;
+    justify-content: space-between;
+}
+
+.news-title {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 45px;
+    line-height: 110%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    max-width: 542px;
+    z-index: 10;
+}
+
+.news-box-title {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 35px;
+    line-height: 130%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    max-width: 632px;
+    z-index: 10;
+}
+
+.news-box-action {
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+}
+
+
+.news-action a {
+    text-decoration: none;
+}
+
+.btn-news svg {
+    margin-left: 10px;
+}
+
+.news-action-text {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: rgba(255, 255, 255, 0.5);
+    max-width: 198px;
+    margin-left: 20px;
+}
+
+.news-action-text svg {
+    margin-left: 4px;
+}
+
+.news-sweet {
+    position: absolute;
+    left: 0;
+    top: -466px;
+    z-index: 0;
+}
+
+
+
+
+
+
 
 
 

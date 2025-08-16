@@ -129,8 +129,6 @@
 }
 
 .header-action .btn {
-    width: 201px;
-    height: 38px;
     background: #DB880E;
     border-radius: 100px;
     font-family: 'Inter-SemiBold', sans-serif;
@@ -140,6 +138,14 @@
     color: #FFFFFF;
     border: none;
     cursor: pointer;
+}
+
+.header-action a {
+    width: 201px;
+    height: 38px;
+    box-sizing: border-box;
+    text-decoration: none;
+    padding: 10px 25px;
 }
 
 .header-action .btn:hover {

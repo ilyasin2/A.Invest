@@ -46,4 +46,14 @@ document.addEventListener('DOMContentLoaded', function () {
     document.querySelectorAll('.main-statistics-level-number, .income-block').forEach(counter => {
         observer.observe(counter);
     });
+
+
+    $('.projects-slick').slick({
+        infinite: true,
+        slidesToShow: 2,
+        slidesToScroll: 1,
+        variableWidth: true,
+        dots: true,
+    });
+
 });
