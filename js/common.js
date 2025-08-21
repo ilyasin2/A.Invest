@@ -195,16 +195,16 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
 
-    //плавный скролл до якорных ссылок
-    $(document).on('click', 'a[href^="#"]', function (event) {
-        event.preventDefault();
-
-        $('html, body').animate({
-            scrollTop: $($.attr(this, 'href')).offset().top
-        }, 1000);
-        window.history.pushState({}, '', this.href);
-    });
-
+    // //плавный скролл до якорных ссылок
+    // $(document).on('click', 'a[href^="#"]', function (event) {
+    //     event.preventDefault();
+    //
+    //     $('html, body').animate({
+    //         scrollTop: $($.attr(this, 'href')).offset().top
+    //     }, 1000);
+    //     window.history.pushState({}, '', this.href);
+    // });
+    //
 
 //
 // //плавная прокрутка ссылок

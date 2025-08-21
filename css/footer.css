@@ -9,12 +9,13 @@
     margin: 0 auto;
     padding: 0 20px 102px;
     box-sizing: border-box;
+    z-index: 10;
 }
 
 .footer-container-block {
     box-sizing: border-box;
     display: flex;
-    justify-content: space-between;
+    /*justify-content: space-between;*/
     padding: 0 2px 8px;
     border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
@@ -22,6 +23,10 @@
 .footer-block {
     display: flex;
     flex-direction: column;
+}
+
+.footer-block:first-child {
+   margin-right: 277px;
 }
 
 .footer-block-title {
