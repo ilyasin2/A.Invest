@@ -438,6 +438,8 @@ img.mfp-img {
     line-height: 120%;
     text-transform: uppercase;
     color: #FFFFFF;
+    z-index: 10;
+    position: relative;
 }
 
 .btn-specific-photo:hover {
