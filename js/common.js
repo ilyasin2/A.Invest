@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', function () {
         return;
     }
 
-    // Добавляем обработчик на КАЖДУЮ кнопку
+    // Добавляем обработчик на каждую кнопку
     openModalBtn.forEach(btn => {
         btn.addEventListener('click', (e) => {
             e.preventDefault();
@@ -86,7 +86,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     });
 
-    // ✅ Валидация
+    // Валидация
     function validateForm() {
         clearErrors();
         let isValid = true;
@@ -147,7 +147,7 @@ document.addEventListener('DOMContentLoaded', function () {
         return isValid;
     }
 
-    // ✅ Очистка ошибок
+    // Очистка ошибок
     function clearErrors() {
         document.querySelectorAll('.contactForm .form-group').forEach(group => {
             const errorDiv = group.querySelector('.error-message');
@@ -157,7 +157,7 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    // ✅ Умная валидация при вводе
+    // Умная валидация при вводе
     document.querySelectorAll('.contactForm input').forEach(input => {
         input.addEventListener('input', function () {
             const errorDiv = this.closest('.form-group').querySelector('.error-message');
@@ -167,12 +167,12 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
 
-//кнопка наверх
+    //кнопка наверх
     const scrollToTopBtn = document.querySelector('.scroll-to-top');
     const scrollThreshold = 300; // Пиксели, после которых показываем кнопку
 
 
-// Плавный скролл наверх
+    // Плавный скролл наверх
     scrollToTopBtn.addEventListener('click', function () {
         window.scrollTo({
             top: 0,
@@ -180,7 +180,7 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     });
 
-// Показываем/скрываем кнопку при скролле
+    // Показываем/скрываем кнопку при скролле
     window.addEventListener('scroll', function () {
         if (window.pageYOffset > scrollThreshold) {
             scrollToTopBtn.classList.add('show');
@@ -189,31 +189,11 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     });
 
-// Проверяем позицию при загрузке
+    // Проверяем позицию при загрузке
     if (window.pageYOffset > scrollThreshold) {
         scrollToTopBtn.classList.add('show');
     }
 
-
-    // //плавный скролл до якорных ссылок
-    // $(document).on('click', 'a[href^="#"]', function (event) {
-    //     event.preventDefault();
-    //
-    //     $('html, body').animate({
-    //         scrollTop: $($.attr(this, 'href')).offset().top
-    //     }, 1000);
-    //     window.history.pushState({}, '', this.href);
-    // });
-    //
-
-//
-// //плавная прокрутка ссылок
-//     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-//         anchor.addEventListener('click', function (e) {
-//             e.preventDefault();
-//             document.querySelector(this.getAttribute('href')).scrollIntoView({behavior: 'smooth'});
-//         });
-//     });
 
     // wow.js
     new WOW({

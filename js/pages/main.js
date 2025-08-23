@@ -43,11 +43,13 @@ document.addEventListener('DOMContentLoaded', function () {
         rootMargin: '0px 0px 50px 0px'
     });
 
-    document.querySelectorAll('.main-statistics-level-number, .income-block').forEach(counter => {
+    document.querySelectorAll('.main-statistics-level-number, .income-block, .about-counter-number').forEach(counter => {
         observer.observe(counter);
     });
 
+});
 
+// Slick
     $('.projects-slick').slick({
         infinite: true,
         slidesToShow: 2,
@@ -57,4 +59,3 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
 
-});

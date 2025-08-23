@@ -44,6 +44,7 @@ body {
 
 .main-title {
     position: relative;
+    margin-bottom: 235px;
 }
 
 .main-title h1 {
@@ -96,9 +97,7 @@ body {
 }
 
 .main-statistics {
-    margin-top: 195px;
     display: flex;
-    padding-top: 27px;
     border-top: 1px solid rgba(255, 255, 255, 0.2);
 
 }
@@ -127,18 +126,17 @@ body {
 }
 
 .main-statistics-level:nth-child(1) {
-    padding-right: 142px;
+    padding: 27px 142px 0 0;
     border-right: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .main-statistics-level:nth-child(2) {
-    padding-right: 142px;
-    padding-left: 20px;
+    padding: 27px 142px 0 20px;
     border-right: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .main-statistics-level:nth-child(3) {
-    padding-left: 20px;
+    padding: 27px 0 0 20px;
 }
 
 .main-statistics-level-number {
@@ -536,12 +534,13 @@ body {
     color: #EAEAEA;
     max-width: 1068px;
     z-index: 10;
+    margin-bottom: 210px;
 }
 
 .services-block {
     display: flex;
     justify-content: center;
-    margin-top: 210px;
+    position: relative;
 }
 
 .services-box {
