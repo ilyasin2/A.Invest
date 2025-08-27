@@ -1,0 +1,283 @@
+body {
+    margin: 0;
+    background: #080808;
+}
+
+.vacancy-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 120px 20px 90px;
+    box-sizing: border-box;
+}
+
+.vacancy-title {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 119px;
+    line-height: 90%;
+    text-align: center;
+    letter-spacing: -0.05em;
+    color: #E6E6E6;
+    max-width: 1034px;
+    margin: 0 auto;
+}
+
+.vacancy-text {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 35px;
+    line-height: 130%;
+    text-align: center;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    max-width: 1060px;
+    margin: 40px auto 70px;
+}
+
+.vacancy-titleH {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 340px;
+    line-height: 110%;
+    letter-spacing: -0.05em;
+    color: rgba(255, 255, 255, 0.1);
+    margin-left: -15px;
+    position: relative;
+    z-index: 10;
+}
+
+.vacancy-cards-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 20px 20px 110px;
+    box-sizing: border-box;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    position: relative;
+}
+
+.vacancy-cards-text {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 40px;
+    position: relative;
+    z-index: 10;
+}
+
+.vacancy-card {
+    background: rgba(237, 238, 240, 0.15);
+    border-radius: 20px;
+    padding: 20px 20px 37px;
+    box-sizing: border-box;
+    display: flex;
+    position: relative;
+    z-index: 10;
+}
+
+.vacancy-card.n1 {
+   margin-top: 2px;
+}
+
+.vacancy-card-title {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 45px;
+    line-height: 110%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    max-width: 465px;
+    margin-bottom: 40px;
+}
+
+.vacancy-card-text {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 140%;
+    letter-spacing: -0.02em;
+    color: #FFFFFF;
+    max-width: 664px;
+}
+
+.vacancy-card-text ul {
+   padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.vacancy-card-blocks {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.vacancy-card-block-list {
+    display: flex;
+    justify-content: space-between;
+}
+
+.vacancy-card-block:first-child {
+margin-right: 195px;
+}
+
+.vacancy-card-block-title {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.vacancy-card-block-text {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: #FFFFFF;
+    margin-top: 20px;
+}
+
+.vacancy-card-block-text1 {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 15px;
+    line-height: 110%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 2px 2px 2px 15px;
+    width: 103px;
+    height: 28px;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50px;
+    margin-top: 15px;
+}
+
+.vacancy-card-block-text1.sochi {
+    width: 90px;
+}
+
+.vacancy-card-block-text1 svg {
+    margin-left: 8px;
+}
+
+
+.vacancy-card-block-action a {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-vacancy {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 30px;
+    width: 343px;
+    height: 58px;
+   box-sizing: border-box;
+    background: #DB880E;
+    border-radius: 50px;
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    text-transform: uppercase;
+    color: #FFFFFF;
+}
+
+.btn-vacancy svg {
+   margin-left: 10px;
+    margin-top: -3px;
+}
+
+.btn-vacancy:hover {
+    background: rgba(219, 136, 14, 0.9);
+}
+
+.vacancy-sweet1 {
+    position: absolute;
+    top: -650px;
+    left: 0;
+}
+
+.vacancy-sweet2 {
+    position: absolute;
+    bottom: -420px;
+    right: 0;
+}
+
+.form-text {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: #FFFFFF;
+    text-align: center;
+    margin-top: 28px;
+}
+
+.registrationForm{
+    margin-top: 53px;
+}
+
+.form-resume-block {
+    display: flex;
+    align-items: center;
+    margin-top: 31px;
+}
+
+.form-resume {
+    position: relative;
+    z-index: 10;
+    display: flex;
+}
+
+.form-resume a {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    text-decoration-line: underline;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.file-input {
+    display: none;
+}
+
+.upload-label {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    text-decoration-line: underline;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+#resumeError {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 20px;
+    display: none;
+    z-index: 1;
+    margin-top: 20px;
+}
+
+
+.form-resume-text {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: rgba(255, 255, 255, 0.5);
+    margin-left: 7px;
+    position: relative;
+    z-index: 10;
+}
+
+.btn-form.reg {
+    width: 343px;
+}
