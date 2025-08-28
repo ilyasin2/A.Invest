@@ -1,0 +1,167 @@
+body {
+    margin: 0;
+    background: #080808;
+}
+
+.our-contacts-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 106px 20px 141px;
+    box-sizing: border-box;
+}
+
+.our-contacts-title {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 120px;
+    line-height: 110%;
+    text-align: center;
+    letter-spacing: -0.07em;
+    color: #E6E6E6;
+    z-index: 10;
+    position: relative;
+}
+
+.our-contacts-text {
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 35px;
+    line-height: 130%;
+    text-align: center;
+    letter-spacing: -0.05em;
+    color: #EAEAEA;
+    margin: 40px auto 80px;
+    max-width: 998px;
+    z-index: 10;
+    position: relative;
+}
+
+.our-contacts-box {
+    text-align: center;
+    margin: 0 auto;
+    z-index: 10;
+    position: relative;
+}
+
+.our-contacts-phone a, .our-contacts-email a {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 45px;
+    line-height: 110%;
+    text-align: center;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.our-contacts-phone:nth-child(2) {
+    margin: 10px 0;
+}
+
+.our-contacts-titleH {
+    margin-top: 80px;
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 241px;
+    line-height: 110%;
+    letter-spacing: -0.11em;
+    color: rgba(255, 255, 255, 0.1);
+    z-index: 10;
+    position: relative;
+}
+
+.our-contacts-maps {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 20px 143px;
+    box-sizing: border-box;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.our-contacts-maps-text {
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: rgba(255, 255, 255, 0.5);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 20px 515px 0 0;
+    max-width: 185px;
+}
+
+.our-contacts-maps-box {
+    display: flex;
+    justify-content: space-between;
+    margin: 50px 0 20px;
+}
+
+.our-contacts-maps-addresses {
+    width: 699px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.our-contacts-maps-addresses:first-child {
+    margin-right: 2px;
+}
+
+.our-contacts-maps-address {
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Inter-SemiBold', sans-serif;
+    font-size: 15px;
+    line-height: 120%;
+    letter-spacing: -0.02em;
+    color: #FFFFFF;
+}
+
+.our-contacts-city {
+    display: flex;
+    align-items: center;
+    padding: 2px 2px 2px 15px;
+    box-sizing: border-box;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50px;
+    font-family: 'Inter-Regular', sans-serif;
+    font-size: 15px;
+    line-height: 110%;
+    letter-spacing: -0.05em;
+    color: #FFFFFF;
+    margin-right: 20px;
+    height: 28px;
+}
+
+.our-contacts-city svg {
+    margin-left: 10px;
+}
+
+.maps-container {
+    display: flex;
+    gap: 3px;
+}
+
+.maps-block {
+    flex: 1;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.map {
+    max-width: 699px;
+    width: 100%;
+    height: 636px;
+}
+
+.leaflet-control-container {
+    display: none;
+}
+
+.map img {
+    filter: brightness(1.6) contrast(0.9);
+}
+
+
+.our-contacts-sweet {
+  position: absolute;
+    top: 0;
+    left: 233px;
+}
+
