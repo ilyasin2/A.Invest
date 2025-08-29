@@ -39,7 +39,7 @@
 }
 
 /*Форма заказать звонок и перезвонить вам*/
-.modal-form, .registration-form  {
+.modal-form, .registration-form {
     display: none;
     position: fixed;
     top: 50%;
@@ -284,9 +284,6 @@ input.invalid {
     }
 }
 
-
-
-
 /*Adaptive*/
 @media screen and (max-width: 1250px) {
     .scroll-to-top svg {
@@ -300,9 +297,137 @@ input.invalid {
     }
 }
 
+@media screen and (min-width: 768px) {
+    .burger, .close-menu {
+        display: none !important;
+        cursor: pointer;
+    }
+}
+
 /*580-767*/
 @media screen and (max-width: 767px) {
+    .burger, .close-menu {
+        display: flex;
+        position: absolute;
+        top: 5px;
+        right: 10px;
+    }
+
+    .header-list {
+        display: none;
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        margin: 0;
+        background: #000000b9;
+        top: 0;
+        left: 0;
+        z-index: 999;
+        text-align: center;
+        line-height: 3.429;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transition: right 0.3s ease;
+        padding: 40px 20px;
+        box-sizing: border-box;
+    }
+
+    .header-list.open {
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    .header-menu {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        margin: 100px 0 0 0;
+    }
+
+    .header-address {
+        flex-direction: column;
+        margin-top: 100px;
+        order: 2;
+    }
+
+    .header-phone {
+        margin: 0;
+    }
+
+    .header-list.active {
+        right: 0;
+    }
+
+    .form-container {
+        width: 460px;
+        padding: 20px;
+    }
+
+    .form-title {
+        font-size: 30px;
+    }
+
+    .contactForm {
+        margin-top: 30px;
+    }
+
+    .form-group input {
+        padding: 15px;
+    }
+
+    .btn-form {
+        width: 240px;
+        height: 48px;
+        box-sizing: border-box;
+    }
+
+    .form-action {
+        margin-top: 20px;
+    }
+
+    .popup-success {
+        width: 300px;
+        box-sizing: border-box;
+        padding: 20px;
+        margin: 0;
+    }
+
     .scroll-to-top {
         right: 0;
+    }
+}
+
+/*375-479*/
+@media screen and (max-width: 479px) {
+    .header-action .btn {
+        font-size: 12px;
+    }
+
+    .header-phone a {
+        font-size: 20px;
+    }
+
+    .form-container {
+        width: 300px;
+    }
+
+    .form-group input {
+        padding: 10px;
+    }
+
+    .contactForm {
+        margin-top: 15px;
+    }
+
+    .btn-form {
+        width: 200px;
+        height: 40px;
+        font-size: 13px;
+    }
+
+    .btn-form svg {
+        margin-left: 5px;
+        width: 18px;
     }
 }

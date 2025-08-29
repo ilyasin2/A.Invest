@@ -552,8 +552,6 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
 
-
-
     function validateForm(form) {
         clearErrors();
         let isValid = true;
@@ -648,33 +646,33 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
+        const burger = document.querySelector('.burger');
+        const closeMenu = document.querySelector('.close-menu');
+        const headerList = document.querySelector('.header-list');
 
+        // Закрывает меню при открытии формы
+        openModalBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                if (headerList.classList.contains('open')) {
+                    headerList.classList.remove('open');
+                    closeMenu.style.display = 'none';
+                    burger.style.display = 'flex';
+                }
+            });
+        });
 
+        // Открывает/закрывает меню
+        burger.addEventListener('click', () => {
+            headerList.classList.add('open');
+            burger.style.display = 'none';
+            closeMenu.style.display = 'flex';
+        });
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+        closeMenu.addEventListener('click', () => {
+            headerList.classList.remove('open');
+            closeMenu.style.display = 'none';
+            burger.style.display = 'flex';
+        });
 
 
 
