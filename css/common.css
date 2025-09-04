@@ -319,7 +319,7 @@ input.invalid {
         width: 100%;
         height: 100%;
         margin: 0;
-        background: #000000b9;
+        background: #080808;
         top: 0;
         left: 0;
         z-index: 999;
@@ -342,7 +342,7 @@ input.invalid {
         flex-direction: column;
         align-items: center;
         gap: 20px;
-        margin: 100px 0 0 0;
+        margin: 0;
     }
 
     .header-address {
