@@ -1596,7 +1596,7 @@ body {
 
     .descriptions-block-text {
         margin-top: 40px;
-        font-size: 30px;
+        font-size: 18px;
     }
 
     .descriptions-action {
@@ -1829,8 +1829,6 @@ body {
     }
 }
 
-
-
 /*375-479*/
 @media screen and (max-width: 479px) {
     .main-title h1 {
@@ -2022,7 +2020,6 @@ body {
     }
 
 }
-
 
 @media screen and (max-width: 336px) {
     .main-city:last-child {

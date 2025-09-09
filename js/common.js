@@ -1,387 +1,387 @@
 // document.addEventListener('DOMContentLoaded', function () {
-    // const modalOverlay = document.querySelector('.modal-overlay');
-    // const modalForm = document.querySelector('.modal-form');
-    // const contactForm = document.querySelector('.contactForm');
-    // const successPopup = document.querySelector('.popup-success');
-    // const closeSuccessBtn = document.querySelector('.btn-close-popup');
-    // const openModalBtn = document.querySelectorAll('.open-modal-btn');
-    // const registrationForm = document.querySelector('.registrationForm');
-    //
-    //
-    // // Проверка элементов
-    // if (!openModalBtn.length || !modalOverlay || !contactForm || !registrationForm || !successPopup || !closeSuccessBtn) {
-    //     console.error('Ошибка: один из элементов не найден');
-    //     return;
-    // }
-    //
-    // // // Добавляем обработчик на каждую кнопку
-    // // openModalBtn.forEach(btn => {
-    // //     btn.addEventListener('click', (e) => {
-    // //         e.preventDefault();
-    // //         modalOverlay.style.display = 'flex';
-    // //         modalForm.style.display = 'flex';
-    // //     });
-    // // });
-    //
-    //
-    // // Обработчик для всех кнопок
-    // openModalBtn.forEach(btn => {
-    //     btn.addEventListener('click', (e) => {
-    //         e.preventDefault();
-    //         const formType = btn.getAttribute('data-form');
-    //
-    //         // Скрываем все формы
-    //         document.querySelectorAll('.modal-form').forEach(form => {
-    //             form.style.display = 'none';
-    //         });
-    //
-    //         // Показываем нужную форму
-    //         if (formType === 'call') {
-    //             document.querySelector('.call-form').style.display = 'flex';
-    //         } else if (formType === 'vacancy') {
-    //             document.querySelector('.vacancy-form').style.display = 'flex';
-    //         }
-    //
-    //         modalOverlay.style.display = 'flex';
-    //     });
-    // });
-    //
-    // //
-    // //         // Закрытие попапа успеха
-    // // closeSuccessBtn.addEventListener('click', () => {
-    // //     successPopup.style.display = 'none';
-    // //     modalOverlay.style.display = 'none';
-    // //     modalForm.style.display = 'none';
-    // //     contactForm.reset();
-    // //     clearErrors();
-    // // });
-    //
-    // // Закрытие попапа успеха
-    // closeSuccessBtn.addEventListener('click', () => {
-    //     successPopup.style.display = 'none';
-    //     modalOverlay.style.display = 'none';
-    //     contactForm.reset();
-    //     registrationForm.reset();
-    //     clearErrors();
-    // });
-    //
-    //
-    //
-    // // // Закрытие по клику на оверлей
-    // // modalOverlay.addEventListener('click', (e) => {
-    // //     if (e.target === modalOverlay) {
-    // //         modalOverlay.style.display = 'none';
-    // //         modalForm.style.display = 'none';
-    // //         successPopup.style.display = 'none';
-    // //         contactForm.reset();
-    // //         clearErrors();
-    // //     }
-    // // });
-    //
-    // // Закрытие по клику на оверлей
-    // modalOverlay.addEventListener('click', (e) => {
-    //     if (e.target === modalOverlay) {
-    //         modalOverlay.style.display = 'none';
-    //         document.querySelectorAll('.modal-form').forEach(form => {
-    //             form.style.display = 'none';
-    //         });
-    //         contactForm.reset();
-    //         registrationForm.reset();
-    //         clearErrors();
-    //     }
-    // });
-    //
-    //
-    // //маска телефона
-    // $('.phone-input').mask('+7(999)999-99-99');
-    //
-    // // // Валидация и отправка формы
-    // // contactForm.addEventListener('submit', async (e) => {
-    // //     e.preventDefault();
-    // //
-    // //     if (validateForm()) {
-    // //         const formData = {
-    // //             name: document.querySelector('.name-input').value.trim(),
-    // //             phone: document.querySelector('.phone-input').value,
-    // //             email: document.querySelector('.email-input').value.trim(),
-    // //             submittedAt: new Date().toISOString()
-    // //         };
-    // //         const loader = document.querySelector('.lds-ripple-wrap');
-    // //         loader.style.display = 'flex';
-    // //
-    // //         try {
-    // //             const response = await fetch('https://jsonplaceholder.typicode.com/posts', {
-    // //                 method: 'POST',
-    // //                 headers: {
-    // //                     'Content-Type': 'application/json'
-    // //                 },
-    // //                 body: JSON.stringify(formData)
-    // //             });
-    // //
-    // //             if (response.ok) {
-    // //                 modalForm.style.display = 'none';
-    // //                 modalOverlay.style.display = 'flex';
-    // //                 successPopup.style.display = 'block';
-    // //                 loader.style.display = 'none';
-    // //                 contactForm.reset();
-    // //                 clearErrors();
-    // //             } else {
-    // //                 alert('Ошибка: ' + response.status);
-    // //             }
-    // //         } catch (error) {
-    // //             loader.style.display = 'none';
-    // //             console.error('Ошибка отправки:', error);
-    // //             alert('Не удалось отправить. Проверьте интернет.');
-    // //         }
-    // //     }
-    // // });
-    //
-    //
-    //
-    // // Валидация и отправка формы "Заказать звонок"
-    // contactForm.addEventListener('submit', async (e) => {
-    //     e.preventDefault();
-    //
-    //     if (validateForm(contactForm)) {
-    //         const formData = {
-    //             name: document.querySelector('.name-input').value.trim(),
-    //             phone: document.querySelector('.phone-input').value,
-    //             email: document.querySelector('.email-input').value.trim(),
-    //             submittedAt: new Date().toISOString()
-    //         };
-    //
-    //         try {
-    //             const response = await fetch('https://jsonplaceholder.typicode.com/posts', {
-    //                 method: 'POST',
-    //                 headers: {
-    //                     'Content-Type': 'application/json'
-    //                 },
-    //                 body: JSON.stringify(formData)
-    //             });
-    //
-    //             if (response.ok) {
-    //                 modalOverlay.style.display = 'none';
-    //                 contactForm.reset();
-    //                 successPopup.style.display = 'block';
-    //             } else {
-    //                 alert('Ошибка: ' + response.status);
-    //             }
-    //         } catch (error) {
-    //             alert('Не удалось отправить.');
-    //         }
-    //     }
-    // });
-    //
-    // // Валидация и отправка формы "Откликнуться на вакансию"
-    // registrationForm.addEventListener('submit', async (e) => {
-    //     e.preventDefault();
-    //
-    //     if (validateForm(registrationForm)) {
-    //         // Проверяем, загружено ли резюме
-    //         const resumeLink = document.querySelector('.upload-resume');
-    //         if (!resumeLink.href.includes('file:///')) {
-    //             showError(registrationForm, 'Пожалуйста, прикрепите резюме');
-    //             return;
-    //         }
-    //
-    //         const formData = {
-    //             name: document.querySelector('.name-input').value.trim(),
-    //             phone: document.querySelector('.phone-input').value,
-    //             email: document.querySelector('.email-input').value.trim(),
-    //             resumeUrl: resumeLink.href,
-    //             submittedAt: new Date().toISOString()
-    //         };
-    //
-    //         try {
-    //             const response = await fetch('https://jsonplaceholder.typicode.com/posts', {
-    //                 method: 'POST',
-    //                 headers: {
-    //                     'Content-Type': 'application/json'
-    //                 },
-    //                 body: JSON.stringify(formData)
-    //             });
-    //
-    //             if (response.ok) {
-    //                 modalOverlay.style.display = 'none';
-    //                 registrationForm.reset();
-    //                 successPopup.style.display = 'block';
-    //             } else {
-    //                 alert('Ошибка: ' + response.status);
-    //             }
-    //         } catch (error) {
-    //             alert('Не удалось отправить.');
-    //         }
-    //     }
-    // });
-    //
-    //
-    //
-    // //
-    // //
-    // // // Валидация
-    // // function validateForm() {
-    // //     clearErrors();
-    // //     let isValid = true;
-    // //
-    // //     const nameInput = document.querySelector('.name-input');
-    // //     const phoneInput = document.querySelector('.phone-input');
-    // //     const emailInput = document.querySelector('.email-input');
-    // //
-    // //     const nameError = nameInput.closest('.form-group').querySelector('.error-message');
-    // //     const phoneError = phoneInput.closest('.form-group').querySelector('.error-message');
-    // //     const emailError = emailInput.closest('.form-group').querySelector('.error-message');
-    // //
-    // //     // Валидация ФИО
-    // //     if (!nameInput.value.trim()) {
-    // //         nameError.textContent = 'ФИО обязательно';
-    // //         nameError.style.display = 'block';
-    // //         nameInput.classList.add('invalid');
-    // //         isValid = false;
-    // //     } else if (!/^[А-Яа-яЁё\s-]+$/.test(nameInput.value.trim())) {
-    // //         nameError.textContent = 'Только русские буквы';
-    // //         nameError.style.display = 'block';
-    // //         nameInput.classList.add('invalid');
-    // //         isValid = false;
-    // //     } else {
-    // //         nameError.style.display = 'none';
-    // //         nameInput.classList.remove('invalid');
-    // //     }
-    // //
-    // //     // Валидация телефона
-    // //     const phoneDigits = phoneInput.value.replace(/\D/g, '');
-    // //     if (phoneDigits.length < 11) {
-    // //         phoneError.textContent = 'Введите корректный номер';
-    // //         phoneError.style.display = 'block';
-    // //         phoneInput.classList.add('invalid');
-    // //         isValid = false;
-    // //     } else {
-    // //         phoneError.style.display = 'none';
-    // //         phoneInput.classList.remove('invalid');
-    // //     }
-    // //
-    // //     // Валидация email
-    // //     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    // //     if (!emailInput.value.trim()) {
-    // //         emailError.textContent = 'Email обязателен';
-    // //         emailError.style.display = 'block';
-    // //         emailInput.classList.add('invalid');
-    // //         isValid = false;
-    // //     } else if (!emailRegex.test(emailInput.value.trim())) {
-    // //         emailError.textContent = 'Некорректный email';
-    // //         emailError.style.display = 'block';
-    // //         emailInput.classList.add('invalid');
-    // //         isValid = false;
-    // //     } else {
-    // //         emailError.style.display = 'none';
-    // //         emailInput.classList.remove('invalid');
-    // //     }
-    // //
-    // //     return isValid;
-    // // }
-    // //
-    // // // Очистка ошибок
-    // // function clearErrors() {
-    // //     document.querySelectorAll('.contactForm .form-group').forEach(group => {
-    // //         const errorDiv = group.querySelector('.error-message');
-    // //         const input = group.querySelector('input');
-    // //         if (errorDiv) errorDiv.style.display = 'none';
-    // //         if (input) input.classList.remove('invalid');
-    // //     });
-    // // }
-    // //
-    // // // Умная валидация при вводе
-    // // document.querySelectorAll('.contactForm input').forEach(input => {
-    // //     input.addEventListener('input', function () {
-    // //         const errorDiv = this.closest('.form-group').querySelector('.error-message');
-    // //         if (errorDiv) errorDiv.style.display = 'none';
-    // //         this.classList.remove('invalid');
-    // //     });
-    // // });
-    // //
-    //
-    //
-    //
-    // // Валидация форм
-    // function validateForm(form) {
-    //     clearErrors();
-    //     let isValid = true;
-    //
-    //     const nameInput = form.querySelector('.name-input');
-    //     const phoneInput = form.querySelector('.phone-input');
-    //     const emailInput = form.querySelector('.email-input');
-    //
-    //     const nameError = nameInput.closest('.form-group').querySelector('.error-message');
-    //     const phoneError = phoneInput.closest('.form-group').querySelector('.error-message');
-    //     const emailError = emailInput.closest('.form-group').querySelector('.error-message');
-    //
-    //     // Валидация ФИО
-    //     if (!nameInput.value.trim()) {
-    //         nameError.textContent = 'ФИО обязательно';
-    //         nameError.style.display = 'block';
-    //         nameInput.classList.add('invalid');
-    //         isValid = false;
-    //     } else if (!/^[А-Яа-яЁё\s-]+$/.test(nameInput.value.trim())) {
-    //         nameError.textContent = 'Только русские буквы';
-    //         nameError.style.display = 'block';
-    //         nameInput.classList.add('invalid');
-    //         isValid = false;
-    //     } else {
-    //         nameError.style.display = 'none';
-    //         nameInput.classList.remove('invalid');
-    //     }
-    //
-    //     // Валидация телефона
-    //     const phoneDigits = phoneInput.value.replace(/\D/g, '');
-    //     if (phoneDigits.length < 11) {
-    //         phoneError.textContent = 'Введите корректный номер';
-    //         phoneError.style.display = 'block';
-    //         phoneInput.classList.add('invalid');
-    //         isValid = false;
-    //     } else {
-    //         phoneError.style.display = 'none';
-    //         phoneInput.classList.remove('invalid');
-    //     }
-    //
-    //     // Валидация email
-    //     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    //     if (!emailInput.value.trim()) {
-    //         emailError.textContent = 'Email обязателен';
-    //         emailError.style.display = 'block';
-    //         emailInput.classList.add('invalid');
-    //         isValid = false;
-    //     } else if (!emailRegex.test(emailInput.value.trim())) {
-    //         emailError.textContent = 'Некорректный email';
-    //         emailError.style.display = 'block';
-    //         emailInput.classList.add('invalid');
-    //         isValid = false;
-    //     } else {
-    //         emailError.style.display = 'none';
-    //         emailInput.classList.remove('invalid');
-    //     }
-    //
-    //     return isValid;
-    // }
-    //
-    // // Очистка ошибок
-    // function clearErrors() {
-    //     document.querySelectorAll('.contactForm .form-group, .registrationForm .form-group').forEach(group => {
-    //         const errorDiv = group.querySelector('.error-message');
-    //         const input = group.querySelector('input');
-    //         if (errorDiv) errorDiv.style.display = 'none';
-    //         if (input) input.classList.remove('invalid');
-    //     });
-    // }
-    //
-    // // Умная очистка ошибок при вводе
-    // document.querySelectorAll('.contactForm input, .registrationForm input').forEach(input => {
-    //     input.addEventListener('input', function () {
-    //         const errorDiv = this.closest('.form-group').querySelector('.error-message');
-    //         if (errorDiv) errorDiv.style.display = 'none';
-    //         this.classList.remove('invalid');
-    //     });
-    // });
-    //
-    //
+// const modalOverlay = document.querySelector('.modal-overlay');
+// const modalForm = document.querySelector('.modal-form');
+// const contactForm = document.querySelector('.contactForm');
+// const successPopup = document.querySelector('.popup-success');
+// const closeSuccessBtn = document.querySelector('.btn-close-popup');
+// const openModalBtn = document.querySelectorAll('.open-modal-btn');
+// const registrationForm = document.querySelector('.registrationForm');
+//
+//
+// // Проверка элементов
+// if (!openModalBtn.length || !modalOverlay || !contactForm || !registrationForm || !successPopup || !closeSuccessBtn) {
+//     console.error('Ошибка: один из элементов не найден');
+//     return;
+// }
+//
+// // // Добавляем обработчик на каждую кнопку
+// // openModalBtn.forEach(btn => {
+// //     btn.addEventListener('click', (e) => {
+// //         e.preventDefault();
+// //         modalOverlay.style.display = 'flex';
+// //         modalForm.style.display = 'flex';
+// //     });
+// // });
+//
+//
+// // Обработчик для всех кнопок
+// openModalBtn.forEach(btn => {
+//     btn.addEventListener('click', (e) => {
+//         e.preventDefault();
+//         const formType = btn.getAttribute('data-form');
+//
+//         // Скрываем все формы
+//         document.querySelectorAll('.modal-form').forEach(form => {
+//             form.style.display = 'none';
+//         });
+//
+//         // Показываем нужную форму
+//         if (formType === 'call') {
+//             document.querySelector('.call-form').style.display = 'flex';
+//         } else if (formType === 'vacancy') {
+//             document.querySelector('.vacancy-form').style.display = 'flex';
+//         }
+//
+//         modalOverlay.style.display = 'flex';
+//     });
+// });
+//
+// //
+// //         // Закрытие попапа успеха
+// // closeSuccessBtn.addEventListener('click', () => {
+// //     successPopup.style.display = 'none';
+// //     modalOverlay.style.display = 'none';
+// //     modalForm.style.display = 'none';
+// //     contactForm.reset();
+// //     clearErrors();
+// // });
+//
+// // Закрытие попапа успеха
+// closeSuccessBtn.addEventListener('click', () => {
+//     successPopup.style.display = 'none';
+//     modalOverlay.style.display = 'none';
+//     contactForm.reset();
+//     registrationForm.reset();
+//     clearErrors();
+// });
+//
+//
+//
+// // // Закрытие по клику на оверлей
+// // modalOverlay.addEventListener('click', (e) => {
+// //     if (e.target === modalOverlay) {
+// //         modalOverlay.style.display = 'none';
+// //         modalForm.style.display = 'none';
+// //         successPopup.style.display = 'none';
+// //         contactForm.reset();
+// //         clearErrors();
+// //     }
+// // });
+//
+// // Закрытие по клику на оверлей
+// modalOverlay.addEventListener('click', (e) => {
+//     if (e.target === modalOverlay) {
+//         modalOverlay.style.display = 'none';
+//         document.querySelectorAll('.modal-form').forEach(form => {
+//             form.style.display = 'none';
+//         });
+//         contactForm.reset();
+//         registrationForm.reset();
+//         clearErrors();
+//     }
+// });
+//
+//
+// //маска телефона
+// $('.phone-input').mask('+7(999)999-99-99');
+//
+// // // Валидация и отправка формы
+// // contactForm.addEventListener('submit', async (e) => {
+// //     e.preventDefault();
+// //
+// //     if (validateForm()) {
+// //         const formData = {
+// //             name: document.querySelector('.name-input').value.trim(),
+// //             phone: document.querySelector('.phone-input').value,
+// //             email: document.querySelector('.email-input').value.trim(),
+// //             submittedAt: new Date().toISOString()
+// //         };
+// //         const loader = document.querySelector('.lds-ripple-wrap');
+// //         loader.style.display = 'flex';
+// //
+// //         try {
+// //             const response = await fetch('https://jsonplaceholder.typicode.com/posts', {
+// //                 method: 'POST',
+// //                 headers: {
+// //                     'Content-Type': 'application/json'
+// //                 },
+// //                 body: JSON.stringify(formData)
+// //             });
+// //
+// //             if (response.ok) {
+// //                 modalForm.style.display = 'none';
+// //                 modalOverlay.style.display = 'flex';
+// //                 successPopup.style.display = 'block';
+// //                 loader.style.display = 'none';
+// //                 contactForm.reset();
+// //                 clearErrors();
+// //             } else {
+// //                 alert('Ошибка: ' + response.status);
+// //             }
+// //         } catch (error) {
+// //             loader.style.display = 'none';
+// //             console.error('Ошибка отправки:', error);
+// //             alert('Не удалось отправить. Проверьте интернет.');
+// //         }
+// //     }
+// // });
+//
+//
+//
+// // Валидация и отправка формы "Заказать звонок"
+// contactForm.addEventListener('submit', async (e) => {
+//     e.preventDefault();
+//
+//     if (validateForm(contactForm)) {
+//         const formData = {
+//             name: document.querySelector('.name-input').value.trim(),
+//             phone: document.querySelector('.phone-input').value,
+//             email: document.querySelector('.email-input').value.trim(),
+//             submittedAt: new Date().toISOString()
+//         };
+//
+//         try {
+//             const response = await fetch('https://jsonplaceholder.typicode.com/posts', {
+//                 method: 'POST',
+//                 headers: {
+//                     'Content-Type': 'application/json'
+//                 },
+//                 body: JSON.stringify(formData)
+//             });
+//
+//             if (response.ok) {
+//                 modalOverlay.style.display = 'none';
+//                 contactForm.reset();
+//                 successPopup.style.display = 'block';
+//             } else {
+//                 alert('Ошибка: ' + response.status);
+//             }
+//         } catch (error) {
+//             alert('Не удалось отправить.');
+//         }
+//     }
+// });
+//
+// // Валидация и отправка формы "Откликнуться на вакансию"
+// registrationForm.addEventListener('submit', async (e) => {
+//     e.preventDefault();
+//
+//     if (validateForm(registrationForm)) {
+//         // Проверяем, загружено ли резюме
+//         const resumeLink = document.querySelector('.upload-resume');
+//         if (!resumeLink.href.includes('file:///')) {
+//             showError(registrationForm, 'Пожалуйста, прикрепите резюме');
+//             return;
+//         }
+//
+//         const formData = {
+//             name: document.querySelector('.name-input').value.trim(),
+//             phone: document.querySelector('.phone-input').value,
+//             email: document.querySelector('.email-input').value.trim(),
+//             resumeUrl: resumeLink.href,
+//             submittedAt: new Date().toISOString()
+//         };
+//
+//         try {
+//             const response = await fetch('https://jsonplaceholder.typicode.com/posts', {
+//                 method: 'POST',
+//                 headers: {
+//                     'Content-Type': 'application/json'
+//                 },
+//                 body: JSON.stringify(formData)
+//             });
+//
+//             if (response.ok) {
+//                 modalOverlay.style.display = 'none';
+//                 registrationForm.reset();
+//                 successPopup.style.display = 'block';
+//             } else {
+//                 alert('Ошибка: ' + response.status);
+//             }
+//         } catch (error) {
+//             alert('Не удалось отправить.');
+//         }
+//     }
+// });
+//
+//
+//
+// //
+// //
+// // // Валидация
+// // function validateForm() {
+// //     clearErrors();
+// //     let isValid = true;
+// //
+// //     const nameInput = document.querySelector('.name-input');
+// //     const phoneInput = document.querySelector('.phone-input');
+// //     const emailInput = document.querySelector('.email-input');
+// //
+// //     const nameError = nameInput.closest('.form-group').querySelector('.error-message');
+// //     const phoneError = phoneInput.closest('.form-group').querySelector('.error-message');
+// //     const emailError = emailInput.closest('.form-group').querySelector('.error-message');
+// //
+// //     // Валидация ФИО
+// //     if (!nameInput.value.trim()) {
+// //         nameError.textContent = 'ФИО обязательно';
+// //         nameError.style.display = 'block';
+// //         nameInput.classList.add('invalid');
+// //         isValid = false;
+// //     } else if (!/^[А-Яа-яЁё\s-]+$/.test(nameInput.value.trim())) {
+// //         nameError.textContent = 'Только русские буквы';
+// //         nameError.style.display = 'block';
+// //         nameInput.classList.add('invalid');
+// //         isValid = false;
+// //     } else {
+// //         nameError.style.display = 'none';
+// //         nameInput.classList.remove('invalid');
+// //     }
+// //
+// //     // Валидация телефона
+// //     const phoneDigits = phoneInput.value.replace(/\D/g, '');
+// //     if (phoneDigits.length < 11) {
+// //         phoneError.textContent = 'Введите корректный номер';
+// //         phoneError.style.display = 'block';
+// //         phoneInput.classList.add('invalid');
+// //         isValid = false;
+// //     } else {
+// //         phoneError.style.display = 'none';
+// //         phoneInput.classList.remove('invalid');
+// //     }
+// //
+// //     // Валидация email
+// //     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+// //     if (!emailInput.value.trim()) {
+// //         emailError.textContent = 'Email обязателен';
+// //         emailError.style.display = 'block';
+// //         emailInput.classList.add('invalid');
+// //         isValid = false;
+// //     } else if (!emailRegex.test(emailInput.value.trim())) {
+// //         emailError.textContent = 'Некорректный email';
+// //         emailError.style.display = 'block';
+// //         emailInput.classList.add('invalid');
+// //         isValid = false;
+// //     } else {
+// //         emailError.style.display = 'none';
+// //         emailInput.classList.remove('invalid');
+// //     }
+// //
+// //     return isValid;
+// // }
+// //
+// // // Очистка ошибок
+// // function clearErrors() {
+// //     document.querySelectorAll('.contactForm .form-group').forEach(group => {
+// //         const errorDiv = group.querySelector('.error-message');
+// //         const input = group.querySelector('input');
+// //         if (errorDiv) errorDiv.style.display = 'none';
+// //         if (input) input.classList.remove('invalid');
+// //     });
+// // }
+// //
+// // // Умная валидация при вводе
+// // document.querySelectorAll('.contactForm input').forEach(input => {
+// //     input.addEventListener('input', function () {
+// //         const errorDiv = this.closest('.form-group').querySelector('.error-message');
+// //         if (errorDiv) errorDiv.style.display = 'none';
+// //         this.classList.remove('invalid');
+// //     });
+// // });
+// //
+//
+//
+//
+// // Валидация форм
+// function validateForm(form) {
+//     clearErrors();
+//     let isValid = true;
+//
+//     const nameInput = form.querySelector('.name-input');
+//     const phoneInput = form.querySelector('.phone-input');
+//     const emailInput = form.querySelector('.email-input');
+//
+//     const nameError = nameInput.closest('.form-group').querySelector('.error-message');
+//     const phoneError = phoneInput.closest('.form-group').querySelector('.error-message');
+//     const emailError = emailInput.closest('.form-group').querySelector('.error-message');
+//
+//     // Валидация ФИО
+//     if (!nameInput.value.trim()) {
+//         nameError.textContent = 'ФИО обязательно';
+//         nameError.style.display = 'block';
+//         nameInput.classList.add('invalid');
+//         isValid = false;
+//     } else if (!/^[А-Яа-яЁё\s-]+$/.test(nameInput.value.trim())) {
+//         nameError.textContent = 'Только русские буквы';
+//         nameError.style.display = 'block';
+//         nameInput.classList.add('invalid');
+//         isValid = false;
+//     } else {
+//         nameError.style.display = 'none';
+//         nameInput.classList.remove('invalid');
+//     }
+//
+//     // Валидация телефона
+//     const phoneDigits = phoneInput.value.replace(/\D/g, '');
+//     if (phoneDigits.length < 11) {
+//         phoneError.textContent = 'Введите корректный номер';
+//         phoneError.style.display = 'block';
+//         phoneInput.classList.add('invalid');
+//         isValid = false;
+//     } else {
+//         phoneError.style.display = 'none';
+//         phoneInput.classList.remove('invalid');
+//     }
+//
+//     // Валидация email
+//     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+//     if (!emailInput.value.trim()) {
+//         emailError.textContent = 'Email обязателен';
+//         emailError.style.display = 'block';
+//         emailInput.classList.add('invalid');
+//         isValid = false;
+//     } else if (!emailRegex.test(emailInput.value.trim())) {
+//         emailError.textContent = 'Некорректный email';
+//         emailError.style.display = 'block';
+//         emailInput.classList.add('invalid');
+//         isValid = false;
+//     } else {
+//         emailError.style.display = 'none';
+//         emailInput.classList.remove('invalid');
+//     }
+//
+//     return isValid;
+// }
+//
+// // Очистка ошибок
+// function clearErrors() {
+//     document.querySelectorAll('.contactForm .form-group, .registrationForm .form-group').forEach(group => {
+//         const errorDiv = group.querySelector('.error-message');
+//         const input = group.querySelector('input');
+//         if (errorDiv) errorDiv.style.display = 'none';
+//         if (input) input.classList.remove('invalid');
+//     });
+// }
+//
+// // Умная очистка ошибок при вводе
+// document.querySelectorAll('.contactForm input, .registrationForm input').forEach(input => {
+//     input.addEventListener('input', function () {
+//         const errorDiv = this.closest('.form-group').querySelector('.error-message');
+//         if (errorDiv) errorDiv.style.display = 'none';
+//         this.classList.remove('invalid');
+//     });
+// });
+//
+//
 
 //
 //
@@ -425,7 +425,6 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
 
-
     // Закрытие по клику на оверлей
     modalOverlay.addEventListener('click', (e) => {
         // Если клик был по оверлею (а не по модалке)
@@ -441,7 +440,6 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
 
-
     // Закрытие попапа успеха
     closeSuccessBtn.addEventListener('click', () => {
         successPopup.style.display = 'none';
@@ -452,10 +450,8 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
 
-
     //маска телефона
     $('.phone-input').mask('+7(999)999-99-99');
-
 
 
     // ✅ Валидация и отправка формы "Заказать звонок"
@@ -619,7 +615,6 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
 
-
     // ✅ Очистка ошибок
     function clearErrors() {
         document.querySelectorAll('.contactForm .form-group, .registrationForm .form-group').forEach(group => {
@@ -642,43 +637,82 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
 
+    // Бургер
+    const burger = document.querySelector('.burger');
+    const closeMenu = document.querySelector('.close-menu');
+    const headerList = document.querySelector('.header-list');
+    const portal = document.querySelector('.mobile-menu-portal');
+    const body = document.body;
 
 
+    // Начальные координаты меню
+    let originalContainer = null;
 
+    // Проверяем ширину экрана и решаем, нужно ли перемещать меню
+    function handleAdaptiveMenu() {
+        const isMobile = window.innerWidth <= 767;
 
-        const burger = document.querySelector('.burger');
-        const closeMenu = document.querySelector('.close-menu');
-        const headerList = document.querySelector('.header-list');
+        if (isMobile && portal && headerList) {
+            // Запоминаем оригинальный контейнер, если ещё не сделано
+            if (!originalContainer) {
+                originalContainer = headerList.parentElement;
+            }
 
-        // Закрывает меню при открытии формы
-        openModalBtns.forEach(btn => {
-            btn.addEventListener('click', () => {
-                if (headerList.classList.contains('open')) {
-                    headerList.classList.remove('open');
-                    closeMenu.style.display = 'none';
-                    burger.style.display = 'flex';
-                }
-            });
+            // Перемещаем в портал, если ещё не там
+            if (headerList.parentElement !== portal) {
+                portal.appendChild(headerList);
+            }
+        } else {
+            // На десктопе возвращаем обратно
+            if (originalContainer && headerList.parentElement !== originalContainer) {
+                originalContainer.appendChild(headerList);
+            }
+        }
+    }
+
+    // Закрывает меню при открытии формы
+    openModalBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            if (headerList.classList.contains('open')) {
+                headerList.classList.remove('open');
+                closeMenu.style.display = 'none';
+                burger.style.display = 'flex';
+            }
         });
+    });
 
-        // Открывает/закрывает меню
-        burger.addEventListener('click', () => {
+
+    // Открытие меню
+    function openMenu() {
+        if (window.innerWidth <= 767) {
             headerList.classList.add('open');
             burger.style.display = 'none';
             closeMenu.style.display = 'flex';
-        });
+            body.classList.add('menu-open');
+        }
+    }
+
+    // Закрытие меню
+    function closeMenuFunc() {
 
         closeMenu.addEventListener('click', () => {
             headerList.classList.remove('open');
             closeMenu.style.display = 'none';
             burger.style.display = 'flex';
+            body.classList.remove('menu-open');
         });
 
+    }
+
+    // Обработчики событий
+    burger.addEventListener('click', openMenu);
+    closeMenu.addEventListener('click', closeMenuFunc);
 
 
+    // Запускаем при загрузке и при изменении размера окна
 
-
-
+    handleAdaptiveMenu();
+    window.addEventListener('resize', handleAdaptiveMenu);
 
 
 
