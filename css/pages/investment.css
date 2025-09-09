@@ -9,8 +9,6 @@ body {
     padding: 121px 20px 85px;
     box-sizing: border-box;
     overflow: hidden;
-    position: relative;
-    z-index: 10;
 }
 
 .investment-title {
