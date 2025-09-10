@@ -1047,6 +1047,8 @@ body {
     display: block;
 }
 
+/*Adaptive*/
+
 @media screen and (max-width: 1440px) {
     .main-title {
         display: flex;
@@ -1999,8 +2001,8 @@ body {
     }
 
     .case1, .case2, .case3, .case4, .case5, .case6 {
-        height: 376px;
         width: 290px !important;
+        padding: 10px;
     }
 
     .projects-slick .slick-slide {

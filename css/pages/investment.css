@@ -836,6 +836,10 @@ body {
         margin-top: 20px;
     }
 
+    .rules-reasons {
+        max-width: 460px;
+    }
+
     .rules-reason-text:nth-child(2) {
         margin: 0;
     }

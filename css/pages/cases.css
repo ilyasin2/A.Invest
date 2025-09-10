@@ -6,7 +6,7 @@ body {
 .cases-container {
     max-width: 1440px;
     margin: 0 auto;
-    padding: 125px 20px 111px;
+    padding: 125px 20px 11px;
     box-sizing: border-box;
 }
 
@@ -18,6 +18,8 @@ body {
     letter-spacing: -0.05em;
     color: #E6E6E6;
     margin-bottom: 63px;
+    position: relative;
+    z-index: 10;
 }
 
 .cases-text {
@@ -27,6 +29,8 @@ body {
     letter-spacing: -0.02em;
     color: rgba(255, 255, 255, 0.5);
     margin-bottom: 40px;
+    position: relative;
+    z-index: 10;
 }
 
 .cases-cards {
@@ -35,20 +39,56 @@ body {
 
 .cases-sweet {
     position: absolute;
-    top: -300px;
-    left: -18px;
+    top: -426px;
+    width: 100%;
+    height: auto;
+    max-width: 1440px;
+    left: 48%;
+    transform: translateX(-50%);
+}
+
+.cases-sweet svg {
+    width: 100%;
+    height: 100%;
+    display: block;
 }
 
 .cases-sweet2 {
     position: absolute;
-    bottom: 350px;
-    right: -20px;
+    top: 1100px;
+    width: 100%;
+    height: auto;
+    max-width: 1440px;
+    right: 50%;
+    transform: translateX(50%);
+}
+
+.cases-sweet2 svg {
+    width: 100%;
+    height: 100%;
+    max-height: 2000px;
+    display: block;
 }
 
 .cases-sweet3 {
     position: absolute;
-    bottom: -633px;
-    right: -36px;
+    bottom: -542px;
+    width: 100%;
+    height: auto;
+    max-width: 1440px;
+    right: 50%;
+    transform: translateX(50%);
+}
+
+.cases-sweet3 svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+
+.cases-sweet-cs, .cases-sweet2-cs, .cases-sweet3-cs {
+    display: none;
 }
 
 .cases-card {
@@ -103,6 +143,10 @@ body {
     display: flex;
 }
 
+.cases-card-text.cac {
+    display: none;
+}
+
 .cases-image img {
     width: 356px;
     height: 442px;
@@ -116,4 +160,233 @@ body {
     height: 442px;
     border-radius: 21px;
     cursor: pointer;
+}
+
+/*Adaptive*/
+
+
+@media screen and (max-width: 1400px) {
+    .cases-container {
+        padding-right: 0;
+    }
+
+    .cases-card-text {
+        margin-right: 20px;
+    }
+
+    .cases-case {
+        overflow-x: auto;
+        overflow-y: hidden;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        padding-right: 20px;
+    }
+
+    .cases-sweet {
+        left: 46%;
+    }
+
+}
+
+@media screen and (max-width: 1300px) {
+    .cases-title {
+        font-size: 90px;
+    }
+}
+
+/*768-1023*/
+@media screen and (max-width: 1023px) {
+    .cases-container {
+        padding-bottom: 0;
+    }
+
+    .cases-title {
+        font-size: 70px;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    .cases-sweet3 {
+        bottom: -605px;
+        right: 65%;
+    }
+}
+
+@media screen and (max-width: 920px) {
+    .cases-sweet3 {
+        bottom: -646px;
+    }
+}
+
+
+/*580-767*/
+@media screen and (max-width: 767px) {
+    .cases-container {
+        padding: 60px 0 0 20px;
+    }
+
+    .cases-title {
+        font-size: 50px;
+    }
+
+    .cases-image img, .cases-image2 img {
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        height: 376px;
+        width: 321px !important;
+    }
+
+    .cases-card-title {
+        font-size: 25px;
+    }
+
+}
+
+/*480-579*/
+@media screen and (max-width: 579px) {
+    .cases-title {
+        text-align: left;
+        margin-bottom: 60px;
+    }
+
+    .cases-card-title {
+        font-size: 25px;
+    }
+
+    .cases-text, .cases-card-list {
+        margin-bottom: 20px;
+    }
+
+    .cases-card-text.cac {
+        display: flex;
+        margin-top: 30px;
+    }
+
+    .cases-card-text {
+        display: none;
+    }
+
+    .cases-card {
+        margin-bottom: 50px;
+    }
+
+    .cases-sweet3 {
+        bottom: -532px;
+    }
+
+}
+
+/*375-479*/
+@media screen and (max-width: 479px) {
+    .cases-title {
+        font-size: 43px;
+    }
+
+
+    .cases-sweet {
+        left: 44%
+    }
+
+
+}
+
+@media screen and (max-width: 410px) {
+    .cases-sweet3 {
+        bottom: -580px;
+    }
+
+}
+
+/*320-374*/
+@media screen and (max-width: 374px) {
+    .cases-container {
+        padding-right: 20px;
+    }
+
+    .cases-sweet, .cases-sweet2, .cases-sweet3 {
+        display: none;
+    }
+
+    .cases-sweet-cs {
+        display: block;
+        position: absolute;
+        top: -426px;
+        width: 114%;
+        height: auto;
+        max-width: 375px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .cases-sweet-cs svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+    }
+
+    .cases-sweet2-cs {
+        display: block;
+        position: absolute;
+        top: 1200px;
+        width: 100%;
+        max-width: 400px;
+        left: 57%;
+        transform: translateX(-50%);
+    }
+
+    .cases-sweet2-cs svg {
+        max-height: 1429px;
+        height: auto;
+        display: block;
+    }
+
+    .cases-sweet3-cs {
+        display: block;
+        position: absolute;
+        bottom: -526px;
+        width: 114%;
+        max-width: 400px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .cases-sweet3-cs svg {
+        max-height: 1429px;
+        height: auto;
+        display: block;
+    }
+
+
+    .cases-image, .cases-image2, .cases-card-text {
+        display: none;
+    }
+
+
+    .cases-cards {
+        max-width: 332px;
+    }
+
+    .cases-case {
+        padding-right: 0;
+    }
+
+    .cases-case .case1, .cases-case .case2, .cases-case .case3,
+    .cases-case .case4, .cases-case .case5, .cases-case .case6 {
+        max-width: 332px !important;
+        width: 100% !important;
+        padding: 10px;
+    }
+
+    .cases-sweet {
+        left: 43%;
+    }
+
+}
+
+
+@media screen and (max-width: 352px) {
+    .cases-card-title {
+        font-size: 22px;
+    }
 }

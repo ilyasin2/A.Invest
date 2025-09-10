@@ -297,7 +297,7 @@ input.invalid {
 
     .scroll-to-top {
         bottom: 0;
-        right: 20px;
+        right: -20px;
     }
 }
 
@@ -449,9 +449,6 @@ input.invalid {
         margin: 0;
     }
 
-    .scroll-to-top {
-        right: 0;
-    }
 }
 
 /*375-479*/
