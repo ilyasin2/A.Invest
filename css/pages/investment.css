@@ -928,6 +928,10 @@ body {
         margin-left: -26px;
     }
 
+    .investment-consultation-action-text {
+        font-size: 13px;
+    }
+
     .rules-sweet {
         display: none;
     }

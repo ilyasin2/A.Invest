@@ -1560,7 +1560,6 @@ body {
 
 }
 
-
 /*480-579*/
 @media screen and (max-width: 579px) {
     .main-statistics-level-number {
@@ -1944,6 +1943,10 @@ body {
 
     .description-step-text {
         max-width: 130px;
+    }
+
+    .descriptions-action-text, .news-action-text {
+        font-size: 13px;
     }
 
     .advantages-box {
