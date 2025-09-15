@@ -8,6 +8,7 @@ body {
     margin: 0 auto;
     padding: 120px 20px 90px;
     box-sizing: border-box;
+    overflow: hidden;
 }
 
 .vacancy-title {
@@ -19,6 +20,8 @@ body {
     color: #E6E6E6;
     max-width: 1034px;
     margin: 0 auto;
+    position: relative;
+    z-index: 10;
 }
 
 .vacancy-text {
@@ -30,6 +33,8 @@ body {
     color: #FFFFFF;
     max-width: 1060px;
     margin: 40px auto 70px;
+    position: relative;
+    z-index: 10;
 }
 
 .vacancy-titleH {
@@ -39,6 +44,7 @@ body {
     letter-spacing: -0.05em;
     color: rgba(255, 255, 255, 0.1);
     margin-left: -15px;
+    width: 3000px;
     position: relative;
     z-index: 10;
 }
@@ -69,12 +75,18 @@ body {
     padding: 20px 20px 37px;
     box-sizing: border-box;
     display: flex;
+    flex-direction: column;
     position: relative;
     z-index: 10;
 }
 
+.vacancy-card-box {
+    display: flex;
+    align-items: baseline;
+}
+
 .vacancy-card.n1 {
-   margin-top: 2px;
+    margin-top: 2px;
 }
 
 .vacancy-card-title {
@@ -94,27 +106,30 @@ body {
     letter-spacing: -0.02em;
     color: #FFFFFF;
     max-width: 664px;
+    margin-right: 30px;
 }
 
 .vacancy-card-text ul {
-   padding-left: 20px;
+    padding-left: 20px;
     margin-bottom: 0;
 }
 
 .vacancy-card-blocks {
     display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+    justify-content: flex-start;
     margin-top: 10px;
+    align-items: flex-end;
 }
+
 
 .vacancy-card-block-list {
     display: flex;
     justify-content: space-between;
+    margin-left: 230px;
 }
 
 .vacancy-card-block:first-child {
-margin-right: 195px;
+    margin-right: 195px;
 }
 
 .vacancy-card-block-title {
@@ -161,7 +176,6 @@ margin-right: 195px;
     margin-left: 8px;
 }
 
-
 .vacancy-card-block-action a {
     text-decoration: none;
     cursor: pointer;
@@ -174,7 +188,7 @@ margin-right: 195px;
     padding: 20px 30px;
     width: 343px;
     height: 58px;
-   box-sizing: border-box;
+    box-sizing: border-box;
     background: #DB880E;
     border-radius: 50px;
     font-family: 'Inter-SemiBold', sans-serif;
@@ -185,7 +199,7 @@ margin-right: 195px;
 }
 
 .btn-vacancy svg {
-   margin-left: 10px;
+    margin-left: 10px;
     margin-top: -3px;
 }
 
@@ -197,87 +211,171 @@ margin-right: 195px;
     position: absolute;
     top: -650px;
     left: 0;
+    width: 100%;
+    max-width: 500px;
+}
+
+.vacancy-sweet1 svg {
+    width: 100%;
+    height: auto;
 }
 
 .vacancy-sweet2 {
     position: absolute;
     bottom: -420px;
     right: 0;
-}
-
-.form-text {
-    font-family: 'Inter-Regular', sans-serif;
-    font-size: 15px;
-    line-height: 120%;
-    letter-spacing: -0.02em;
-    color: #FFFFFF;
-    text-align: center;
-    margin-top: 28px;
-}
-
-.registrationForm{
-    margin-top: 53px;
-}
-
-.form-resume-block {
-    display: flex;
-    align-items: center;
-    margin-top: 31px;
-}
-
-.form-resume {
-    position: relative;
-    z-index: 10;
-    display: flex;
-}
-
-.form-resume a {
-    font-family: 'Inter-SemiBold', sans-serif;
-    font-size: 15px;
-    line-height: 120%;
-    letter-spacing: -0.02em;
-    text-decoration-line: underline;
-    color: #FFFFFF;
-    cursor: pointer;
-}
-
-.file-input {
-    display: none;
-}
-
-.upload-label {
-    font-family: 'Inter-SemiBold', sans-serif;
-    font-size: 15px;
-    line-height: 120%;
-    letter-spacing: -0.02em;
-    text-decoration-line: underline;
-    color: #FFFFFF;
-    cursor: pointer;
-}
-
-#resumeError {
-    position: absolute;
-    top: 0;
-    left: 0;
     width: 100%;
-    height: 20px;
-    display: none;
-    z-index: 1;
-    margin-top: 20px;
+    max-width: 500px;
 }
 
-
-.form-resume-text {
-    font-family: 'Inter-Regular', sans-serif;
-    font-size: 15px;
-    line-height: 120%;
-    letter-spacing: -0.02em;
-    color: rgba(255, 255, 255, 0.5);
-    margin-left: 7px;
-    position: relative;
-    z-index: 10;
+.vacancy-sweet2 svg {
+    width: 100%;
+    height: auto;
 }
 
-.btn-form.reg {
-    width: 343px;
+/*Adaptive*/
+
+@media screen and (max-width: 1300px) {
+    .vacancy-title {
+        font-size: 90px;
+    }
+}
+
+@media screen and (max-width: 1230px) {
+    .vacancy-card-block:first-child {
+        margin-right: 50px;
+    }
+}
+
+@media screen and (max-width: 1085px) {
+    .vacancy-card-block-list {
+        margin-left: 30px;
+    }
+}
+
+/*768-1023*/
+@media screen and (max-width: 1023px) {
+    .vacancy-title {
+        font-size: 70px;
+    }
+}
+
+@media screen and (max-width: 886px) {
+    .vacancy-card-box {
+        flex-direction: column;
+    }
+
+    .vacancy-card-block-list {
+        margin-left: 0;
+    }
+
+    .vacancy-card-blocks {
+        margin-top: 60px;
+    }
+
+    .vacancy-card-blocks {
+         align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .vacancy-card-text {
+        margin-right: 0;
+    }
+
+    .vacancy-card-block-action {
+        margin-top: 40px;
+    }
+}
+
+/*480-579*/
+@media screen and (max-width: 579px) {
+    .vacancy-container {
+        padding: 105px 20px 50px;
+    }
+
+    .vacancy-title {
+        text-align: left;
+        font-size: 66px;
+    }
+
+    .vacancy-text {
+        text-align: left;
+        font-size: 25px;
+        margin-bottom: 0;
+    }
+
+    .vacancy-titleH {
+        font-size: 200px;
+        height: 188px;
+    }
+
+    .vacancy-card-title {
+        font-size: 25px;
+    }
+
+    .vacancy-card-title {
+        margin-bottom: 30px;
+    }
+}
+
+/*375-479*/
+@media screen and (max-width: 479px) {
+    .vacancy-title {
+        font-size: 43px;
+    }
+
+    .vacancy-text {
+        font-size: 18px;
+    }
+
+    .vacancy-card-block-action a {
+        max-width: 321px;
+        width: 100%;
+        height: 56px;
+    }
+
+    .btn-vacancy {
+        font-size: 13px;
+    }
+
+    .btn-vacancy svg {
+        margin-top: -2px;
+    }
+}
+
+@media screen and (max-width: 392px) {
+    .btn-vacancy span {
+        display: none;
+    }
+
+    .vacancy-card-block-action a {
+        padding: 20px 60px;
+    }
+
+    .vacancy-card-block-text {
+        margin-top: 15px;
+    }
+}
+
+/*320-374*/
+@media screen and (max-width: 374px) {
+    .vacancy-title {
+        font-size: 35px;
+    }
+
+    .vacancy-card-block-action a {
+        padding: 20px 48px;
+    }
+}
+
+@media screen and (max-width: 350px) {
+    .vacancy-card-block:first-child {
+        margin-right: 30px;
+    }
+}
+
+@media screen and (max-width: 330px) {
+    .vacancy-card-title {
+        max-width: 150px;
+    }
 }
