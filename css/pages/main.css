@@ -116,13 +116,19 @@ body {
 
 .main-statistics-level-text {
     display: flex;
+    align-items: baseline;
+    position: relative;
+    z-index: 10;
+}
+
+.main-statistics-level-text span {
+    display: flex;
+    align-items: baseline;
     font-family: 'Inter-SemiBold', sans-serif;
     font-size: 15px;
     line-height: 120%;
     letter-spacing: -0.02em;
     color: #FFFFFF;
-    position: relative;
-    z-index: 10;
 }
 
 .main-statistics-level-text svg {
@@ -1836,6 +1842,10 @@ body {
         font-size: 43px;
     }
 
+    .main-statistics-level-text span {
+        max-width: 126px;
+    }
+
     .main-action a {
         padding: 20px 30px;
         width: 321px;
@@ -1914,6 +1924,10 @@ body {
 
     .btn-main {
         margin-top: 40px;
+    }
+
+    .main-statistics-level-text span {
+        max-width: 114px;
     }
 
     .main-statistics-level-number {

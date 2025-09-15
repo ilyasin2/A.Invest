@@ -37,7 +37,7 @@ body {
     letter-spacing: -0.05em;
     color: rgba(255, 255, 255, 0.1);
     height: 225px;
-    margin: 100px 0 130px 20px;
+    margin: 100px 0 130px;
     z-index: 10;
     position: relative;
     width: 4860px;
@@ -59,7 +59,7 @@ body {
 .about-evidence-container {
     max-width: 1440px;
     margin: 0 auto;
-    padding: 116px 20px 155px;
+    padding: 0 20px 155px;
     box-sizing: border-box;
     position: relative;
 }
@@ -73,6 +73,7 @@ body {
     position: relative;
     z-index: 10;
 }
+
 .about-evidence-title {
     font-family: 'Inter-SemiBold', sans-serif;
     font-size: 45px;
@@ -85,21 +86,26 @@ body {
 }
 
 .about-counter {
-    display: flex;
-    flex-direction: column;
     max-width: 1440px;
 }
 
 .about-counter-block {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
 }
 
 .about-counter-item {
-    width: 475px;
     padding: 25px;
     box-sizing: border-box;
     border-right: 1px solid rgba(255, 255, 255, 0.1);
     border-top: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.about-counter-item.cit {
+    border-right: none;
 }
 
 .about-counter-item.it {
@@ -111,15 +117,22 @@ body {
 }
 
 .about-counter-item svg {
-    margin-right: 4px;
+    margin-right: 14px;
 }
 
 .about-counter-title {
+    display: flex;
+    align-items: baseline;
+}
+
+.about-counter-title span {
     font-family: 'Inter-SemiBold', sans-serif;
     font-size: 15px;
     line-height: 120%;
     letter-spacing: -0.02em;
     color: #FFFFFF;
+    display: flex;
+    align-items: baseline;
 }
 
 .about-counter-list {
@@ -139,10 +152,11 @@ body {
 
 .about-counter-number.nu {
     letter-spacing: -0.2em;
+
 }
 
 .about-counter-nums {
-   display: flex;
+    display: flex;
     flex-direction: column;
     justify-content: space-between;
     margin-left: 15px;
@@ -156,6 +170,7 @@ body {
     color: #FFFFFF;
     margin: 25px 0 0 10px;
 }
+
 .about-counter-num.ns {
     font-size: 32px;
 }
@@ -195,6 +210,8 @@ body {
     color: #FFFFFF;
     margin: 30px auto 80px;
     max-width: 780px;
+    position: relative;
+    z-index: 10;
 }
 
 .about-slick {
@@ -209,7 +226,7 @@ body {
     width: 348px;
     height: 348px;
     box-sizing: border-box;
-    display: flex!important;
+    display: flex !important;
     flex-direction: column;
     justify-content: space-between;
     align-items: flex-end;
@@ -258,27 +275,21 @@ body {
     margin-right: 2px;
 }
 
-
 .about-slick .slick-prev:before {
-    content: url(../../img/pages/main/arrow-left.png);
+    display: none;
 }
 
 .about-slick .slick-next:before {
-    content: url(../../img/pages/main/arrow-right.png);
-}
-
-.about-slick .slick-prev, .about-slick .slick-next {
-    top: -10%;
+    display: none;
 }
 
 .about-slick .slick-prev {
-    left: calc(100% - 85px);
+    display: none !important;
 }
 
 .about-slick .slick-next {
-    right: calc(10% - 125px);
+    display: none !important;
 }
-
 
 .about-slick .slick-dots {
     position: relative;
@@ -339,4 +350,259 @@ body {
     position: absolute;
     top: -400px;
     left: 0;
+}
+
+.about-sweet3 svg {
+    height: auto;
+    width: 100%;
+}
+
+.about-sweet4 {
+    position: absolute;
+    top: -525px;
+    height: auto;
+    max-width: 1440px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: -1;
+}
+
+.about-sweet4 svg {
+    height: auto;
+    display: block;
+
+}
+
+.about-sweet4-cs {
+    display: none;
+    z-index: -1;
+}
+
+/*Adaptive*/
+
+@media screen and (max-width: 1440px) {
+    .about-counter-block {
+        grid-template-columns: 1fr 1fr;
+        justify-items: center;
+    }
+
+    .about-counter-item {
+        max-width: 475px;
+        width: 100%;
+        padding: 25px 20px 25px 0;
+        box-sizing: border-box;
+        border-right: none;
+        border-top: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .about-counter-item.it {
+        padding-bottom: 25px;
+    }
+
+    .about-team-container {
+        padding-right: 0;
+    }
+}
+
+@media screen and (max-width: 1300px) {
+    .about-title {
+        font-size: 90px;
+    }
+
+    .about-counter-number {
+        font-size: 160px;
+        height: 150px;
+    }
+}
+
+/*768-1023*/
+@media screen and (max-width: 1023px) {
+    .about-title {
+        font-size: 70px;
+    }
+
+    .about-counter-number {
+        font-size: 120px;
+        height: 116px;
+    }
+
+    .about-counter-num {
+        margin: 10px 0 0 10px;
+    }
+}
+
+/*580-767*/
+@media screen and (max-width: 767px) {
+    .about-evidence-container {
+        padding: 0 20px 85px;
+    }
+
+    .about-counter-block {
+        grid-template-columns: 1fr;
+    }
+
+    .about-counter-item, .about-counter-item.right {
+        max-width: 760px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-direction: row;
+    }
+
+    .about-counter-item:last-child {
+        border-bottom: none;
+    }
+
+    .about-counter-num1 {
+        display: none;
+    }
+
+    .about-counter-nums {
+        margin-left: 0;
+    }
+
+    .about-counter-num.ns {
+        margin: -20px 0 0 -100px;
+    }
+
+    .about-counter-list {
+        justify-content: space-between;
+    }
+
+    .about-counter-number.nn {
+        margin-right: 35px;
+    }
+
+    .about-counter-list.ll {
+        flex-direction: column-reverse;
+        align-items: flex-end;
+        margin: 0;
+    }
+
+    .about-counter-num.ns {
+        margin: 0;
+    }
+
+    .about-slick .slick-dots {
+        display: none !important;
+    }
+}
+
+/*480-579*/
+@media screen and (max-width: 579px) {
+    .about-container {
+        padding: 60px 20px 118px;
+    }
+
+    .about-title {
+        text-align: left;
+    }
+
+    .about-text, .about-text2 {
+        text-align: left;
+        font-size: 25px;
+    }
+
+    .about-titleH {
+        margin: 0 0 70px 0;
+    }
+
+    .about-text2 {
+        margin-top: 110px;
+    }
+
+    .about-evidence-title {
+        font-size: 25px;
+        margin: 20px 0 15px;
+    }
+
+    .about-counter-number {
+        font-size: 80px;
+        height: 76px;
+    }
+
+    .about-counter-list {
+        justify-content: flex-end;
+    }
+
+    .about-counter-num {
+        font-size: 20px;
+    }
+
+    .about-counter-num1 {
+        font-size: 40px;
+    }
+
+    .about-counter-num.ns {
+        margin: -20px 0 0 -15px;
+        font-size: 20px;
+    }
+
+    .about-counter-item {
+        padding: 25px 0;
+    }
+
+    .about-counter-number.nn {
+        margin-right: 25px;
+    }
+
+    .about-team-title {
+        font-size: 25px;
+        text-align: left;
+        margin: 20px 0 40px;
+    }
+}
+
+/*375-479*/
+@media screen and (max-width: 479px) {
+    .about-title {
+        font-size: 43px;
+    }
+
+    .about-text {
+        font-size: 18px;
+    }
+
+    .about-counter-title span {
+        max-width: 160px;
+    }
+
+    .about-team-title {
+        font-size: 18px;
+    }
+}
+
+/*320-374*/
+@media screen and (max-width: 374px) {
+    .about-counter-title span {
+        max-width: 115px;
+    }
+
+    .about-counter-number {
+        font-size: 70px;
+    }
+
+    .about-counter-number.nn {
+        margin-right: 20px;
+    }
+
+    .about-slick-box {
+        width: 290px;
+        height: 320px;
+    }
+
+    .about-slick .slick-slide {
+        width: 290px;
+    }
+
+    .about-slick-box-number {
+        font-family: 'Inter-Regular', sans-serif;
+        font-size: 150px;
+        line-height: 110%;
+        letter-spacing: -0.05em;
+        color: rgba(255, 255, 255, 0.1);
+        height: 142px;
+    }
 }
