@@ -129,8 +129,6 @@ body {
     transform: translateX(-50%);
 }
 
-
-
 .developers-sweet2 svg {
     max-width: 1440px;
     width: 100%;
@@ -293,16 +291,11 @@ body {
     }
 }
 
-
 /*580-767*/
 @media screen and (max-width: 767px) {
     .developers-title {
         font-size: 50px;
     }
-
-    /*.developers-sweet2 {*/
-    /*   height: 950px;*/
-    /*}*/
 }
 
 /*480-579*/
@@ -339,7 +332,6 @@ body {
         bottom: -530px;
     }
 }
-
 
 /*375-479*/
 @media screen and (max-width: 479px) {
@@ -406,7 +398,6 @@ body {
         bottom: -500px;
     }
 }
-
 
 @media screen and (max-width: 335px) {
     .developers-text {

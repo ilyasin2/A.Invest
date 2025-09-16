@@ -111,7 +111,6 @@ body {
     border-top: 1px solid rgba(255, 255, 255, 0.2);
     position: relative;
     z-index: 1;
-
 }
 
 .main-statistics-level-text {
@@ -804,7 +803,6 @@ body {
     right: calc(10% - 125px);
 }
 
-
 .case-city {
     padding: 2px 2px 2px 15px;
     background: rgba(255, 255, 255, 0.1);
@@ -877,7 +875,6 @@ body {
     letter-spacing: -0.05em;
     color: #FFFFFF;
 }
-
 
 .projects-slick .slick-dots {
     position: relative;
@@ -1011,7 +1008,6 @@ body {
     display: flex;
     align-items: center;
 }
-
 
 .news-action a {
     text-decoration: none;
@@ -1159,7 +1155,6 @@ body {
     .projects-slick .slick-prev {
         left: calc(100% - 105px);
     }
-
 }
 
 /*1024-1199*/
@@ -1248,9 +1243,7 @@ body {
     .news-sweet {
         top: -348px;
     }
-
 }
-
 
 /*768-1023*/
 @media screen and (max-width: 1023px) {
@@ -1395,7 +1388,6 @@ body {
     }
 }
 
-
 @media screen and (max-width: 920px) {
     .services-block {
         flex-direction: column;
@@ -1423,7 +1415,6 @@ body {
     }
 }
 
-
 @media screen and (max-width: 860px) {
     .income-block {
         font-size: 240px;
@@ -1448,7 +1439,6 @@ body {
     }
 
 }
-
 
 /*580-767*/
 @media screen and (max-width: 767px) {
@@ -1527,9 +1517,7 @@ body {
     .news-sweet {
         top: 100px;
     }
-
 }
-
 
 @media screen and (max-width: 700px) {
     .descriptions-steps {
@@ -1563,7 +1551,6 @@ body {
     .news-sweet {
         top: 320px;
     }
-
 }
 
 /*480-579*/
@@ -1827,7 +1814,6 @@ body {
     .news-sweet {
         top: 250px;
     }
-
 }
 
 @media screen and (max-width: 530px) {
@@ -1890,7 +1876,6 @@ body {
     .news-sweet {
         top: 350px;
     }
-
 }
 
 @media screen and (max-width: 450px) {
@@ -1910,7 +1895,6 @@ body {
         top: 500px;
     }
 }
-
 
 /*320-374*/
 @media screen and (max-width: 374px) {
@@ -2035,9 +2019,8 @@ body {
     }
 
     .news-sweet {
-       display: none;
+        display: none;
     }
-
 }
 
 @media screen and (max-width: 336px) {

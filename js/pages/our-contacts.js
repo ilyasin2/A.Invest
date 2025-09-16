@@ -19,6 +19,10 @@ document.addEventListener('DOMContentLoaded', () => {
             minZoom: 10
         }).addTo(map);
 
+        // Добавляем затемнение на 20%
+        map.getContainer().style.filter = 'brightness(2.5)';
+
+
         // Маркер с SVG иконкой
         const marker = L.marker(coords, {
             icon: L.divIcon({
@@ -31,6 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 iconAnchor: [8, 8]
             })
         }).addTo(map);
+
 
         // Привязываем popup
         marker.bindPopup(`<b>${name}</b>`);

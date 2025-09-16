@@ -42,7 +42,7 @@ body, html {
     display: block;
 }
 
-/*Форма заказать звонок и перезвонить вам*/
+/*Форма заказать звонок, перезвонить вам и откликнуться на вакансию*/
 .modal-form, .registration-form {
     display: none;
     position: fixed;

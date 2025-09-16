@@ -149,10 +149,9 @@ body {
     position: relative;
 }
 
-
 .investment-sweet {
     position: absolute;
-    top: -1092px;
+    top: 250px;
     right: 0;
     z-index: 10;
 }
@@ -164,7 +163,6 @@ body {
 .investment-sweet3 {
     display: none;
 }
-
 
 .investment-price-text {
     padding-top: 25px;
@@ -511,7 +509,6 @@ body {
     display: none;
 }
 
-
 /*Adaptive*/
 
 @media screen and (max-width: 1440px) {
@@ -520,7 +517,6 @@ body {
         border-right: none;
     }
 }
-
 
 @media screen and (max-width: 1400px) {
     .investment-snake, .investment-description-block.five, .investment-description-block.eight,
@@ -667,12 +663,6 @@ body {
     }
 }
 
-/*1024-1199*/
-@media screen and (max-width: 1199px) {
-
-}
-
-
 /*768-1023*/
 @media screen and (max-width: 1023px) {
     .investment-consultation-container {
@@ -707,7 +697,6 @@ body {
     }
 }
 
-
 @media screen and (max-width: 1000px) {
     .rules-sweet {
         top: 8px;
@@ -719,7 +708,6 @@ body {
         top: 50px;
     }
 }
-
 
 @media screen and (max-width: 830px) {
     .investment-box {
@@ -755,7 +743,6 @@ body {
         top: 180px;
     }
 }
-
 
 /*480-579*/
 @media screen and (max-width: 579px) {
@@ -821,7 +808,6 @@ body {
         font-size: 200px;
         height: 185px;
         justify-content: flex-end;
-
     }
 
     .rules-text {
@@ -847,9 +833,7 @@ body {
     .rules-reason-text br {
         display: none;
     }
-
 }
-
 
 /*375-479*/
 @media screen and (max-width: 479px) {
@@ -936,7 +920,6 @@ body {
         display: none;
     }
 
-
     .rules-sweet2 {
         display: block;
         top: -400px;
@@ -982,6 +965,5 @@ body {
     .investment-price-list {
         margin-bottom: 81px;
     }
-
 }
 

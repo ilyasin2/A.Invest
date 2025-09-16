@@ -8,6 +8,7 @@ body {
     margin: 0 auto;
     padding: 106px 20px 141px;
     box-sizing: border-box;
+    overflow: hidden;
 }
 
 .our-contacts-title {
@@ -65,6 +66,7 @@ body {
     color: rgba(255, 255, 255, 0.1);
     z-index: 10;
     position: relative;
+    width: 3000px;
 }
 
 .our-contacts-maps {
@@ -84,6 +86,7 @@ body {
     border-right: 1px solid rgba(255, 255, 255, 0.1);
     padding: 20px 515px 0 0;
     max-width: 185px;
+    margin-bottom: 50px;
 }
 
 .our-contacts-maps-box {
@@ -97,6 +100,11 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    margin-bottom: 20px;
+}
+
+.our-contacts-maps-address-s {
+    display: none;
 }
 
 .our-contacts-maps-addresses:first-child {
@@ -111,6 +119,10 @@ body {
     line-height: 120%;
     letter-spacing: -0.02em;
     color: #FFFFFF;
+}
+
+.our-contacts-maps-addresses.gap {
+    display: none;
 }
 
 .our-contacts-city {
@@ -136,32 +148,208 @@ body {
 .maps-container {
     display: flex;
     gap: 3px;
+    position: relative;
 }
 
 .maps-block {
     flex: 1;
-    border-radius: 20px;
-    overflow: hidden;
 }
 
 .map {
     max-width: 699px;
     width: 100%;
-    height: 636px;
+    height: auto;
+    aspect-ratio: 699 / 636;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    isolation: isolate;
+}
+
+.leaflet-container {
+    border-radius: 20px;
+    background: transparent !important;
 }
 
 .leaflet-control-container {
     display: none;
 }
 
-.map img {
-    filter: brightness(1.6) contrast(0.9);
+.our-contacts-sweet-cs {
+    display: none;
 }
-
 
 .our-contacts-sweet {
-  position: absolute;
+    position: absolute;
     top: 0;
     left: 0;
+    width: 100%;
+    max-width: 1440px;
 }
+
+.our-contacts-sweet svg {
+    width: 100%;
+    height: auto;
+}
+
+.our-contacts-sweet1 {
+    display: none;
+}
+
+/*Adaptive*/
+
+@media screen and (max-width: 1300px) {
+    .our-contacts-title {
+        font-size: 90px;
+    }
+}
+
+/*1024-1199*/
+@media screen and (max-width: 1199px) {
+    .maps-container {
+        flex-direction: column;
+        max-width: 699px;
+        margin: 0 auto;
+        gap: 60px;
+    }
+
+    .our-contacts-maps-text {
+        border-right: none;
+        padding: 20px 0 0 0;
+        max-width: 300px;
+    }
+
+    .our-contacts-maps-box {
+        display: none;
+    }
+
+    .our-contacts-maps-addresses.gap {
+        display: flex;
+        width: 100%;
+        max-width: 699px;
+    }
+}
+
+/*768-1023*/
+@media screen and (max-width: 1023px) {
+    .our-contacts-title {
+        font-size: 70px;
+    }
+}
+
+@media screen and (max-width: 630px) {
+    .our-contacts-maps-text {
+        margin-bottom: 40px;
+    }
+
+    .our-contacts-maps-addresses.gap {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .our-contacts-city {
+        margin-right: 0;
+    }
+
+    .our-contacts-maps-address {
+        order: 2;
+        margin-top: 10px;
+    }
+}
+
+/*480-579*/
+@media screen and (max-width: 579px) {
+    .our-contacts-container {
+        padding: 106px 20px 90px;
+    }
+
+    .our-contacts-title {
+        text-align: left;
+    }
+
+    .our-contacts-text {
+        text-align: left;
+        font-size: 25px;
+        margin: 40px 0;
+    }
+
+    .our-contacts-box {
+        text-align: left;
+    }
+
+    .our-contacts-phone a, .our-contacts-email a {
+        font-size: 25px;
+    }
+
+    .our-contacts-titleH {
+        margin-top: 60px;
+        font-size: 125px;
+        height: 136px;
+    }
+}
+
+/*375-479*/
+@media screen and (max-width: 479px) {
+    .our-contacts-title {
+        font-size: 43px;
+    }
+
+    .our-contacts-text {
+        font-size: 18px;
+    }
+
+    .leaflet-popup-content-wrapper {
+        max-width: 200px;
+        padding: 8px;
+    }
+
+    .leaflet-popup-content {
+        font-size: 12px;
+        margin: 6px;
+        line-height: 1.2;
+    }
+
+    .leaflet-popup-tip {
+        width: 10px;
+        height: 10px;
+    }
+}
+
+/*320-374*/
+@media screen and (max-width: 374px) {
+    .our-contacts-sweet-cs {
+        display: block;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        max-width: 375px;
+    }
+
+    .our-contacts-sweet-cs svg {
+        width: 100%;
+        height: auto;
+    }
+
+    .our-contacts-sweet {
+        display: none;
+    }
+
+    .our-contacts-sweet1 {
+        display: block;
+        top: 878px;
+        position: absolute;
+        width: 100%;
+        height: auto;
+        max-width: 375px;
+        left: 44%;
+        transform: translateX(-50%);
+    }
+
+    .our-contacts-sweet1 svg {
+        width: 100%;
+        height: auto;
+    }
+}
+
 

@@ -121,7 +121,6 @@ body {
     align-items: flex-end;
 }
 
-
 .vacancy-card-block-list {
     display: flex;
     justify-content: space-between;
@@ -274,7 +273,7 @@ body {
     }
 
     .vacancy-card-blocks {
-         align-items: flex-start;
+        align-items: flex-start;
         flex-direction: column;
     }
 

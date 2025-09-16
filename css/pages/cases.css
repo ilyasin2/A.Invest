@@ -86,7 +86,6 @@ body {
     display: block;
 }
 
-
 .cases-sweet-cs, .cases-sweet2-cs, .cases-sweet3-cs {
     display: none;
 }
@@ -164,7 +163,6 @@ body {
 
 /*Adaptive*/
 
-
 @media screen and (max-width: 1400px) {
     .cases-container {
         padding-right: 0;
@@ -185,7 +183,6 @@ body {
     .cases-sweet {
         left: 46%;
     }
-
 }
 
 @media screen and (max-width: 1300px) {
@@ -217,7 +214,6 @@ body {
         bottom: -646px;
     }
 }
-
 
 /*580-767*/
 @media screen and (max-width: 767px) {
@@ -274,7 +270,6 @@ body {
     .cases-sweet3 {
         bottom: -532px;
     }
-
 }
 
 /*375-479*/
@@ -283,19 +278,15 @@ body {
         font-size: 43px;
     }
 
-
     .cases-sweet {
         left: 44%
     }
-
-
 }
 
 @media screen and (max-width: 410px) {
     .cases-sweet3 {
         bottom: -580px;
     }
-
 }
 
 /*320-374*/
@@ -357,11 +348,9 @@ body {
         display: block;
     }
 
-
     .cases-image, .cases-image2, .cases-card-text {
         display: none;
     }
-
 
     .cases-cards {
         max-width: 332px;
@@ -383,7 +372,6 @@ body {
     }
 
 }
-
 
 @media screen and (max-width: 352px) {
     .cases-card-title {

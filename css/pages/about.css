@@ -370,7 +370,6 @@ body {
 .about-sweet4 svg {
     height: auto;
     display: block;
-
 }
 
 .about-sweet4-cs {
@@ -598,11 +597,7 @@ body {
     }
 
     .about-slick-box-number {
-        font-family: 'Inter-Regular', sans-serif;
         font-size: 150px;
-        line-height: 110%;
-        letter-spacing: -0.05em;
-        color: rgba(255, 255, 255, 0.1);
         height: 142px;
     }
 }
