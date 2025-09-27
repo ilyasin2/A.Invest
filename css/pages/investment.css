@@ -351,6 +351,8 @@ body {
     line-height: 120%;
     text-transform: uppercase;
     color: #FFFFFF;
+    position: relative;
+    z-index: 10;
 }
 
 .btn-investment-consultation-action svg {
