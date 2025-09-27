@@ -108,15 +108,59 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
     // Валидация и отправка формы "Откликнуться на вакансию"
+    // Обработчик изменения файла
+    const fileInput = document.getElementById('resumeInput');
+    const uploadLabel = document.querySelector('.upload-label');
+    const resumeFormatHint = document.querySelector('.form-resume-text');
+    const resumeError = document.getElementById('resumeError');
+    const allowedExtensions = ['.doc', '.docx', '.pdf'];
+    const MAX_FILE_SIZE = 5 * 1024 * 1024; // 5 МБ
+
+    if (fileInput && uploadLabel) {
+        fileInput.addEventListener('change', function () {
+            if (this.files.length > 0) {
+                const file = this.files[0];
+                const fileName = file.name;
+                const fileExtension = fileName.slice(fileName.lastIndexOf('.')).toLowerCase();
+
+                // Проверка расширения
+                if (!allowedExtensions.includes(fileExtension)) {
+                    resumeError.textContent = 'Разрешены только .doc, .docx или .pdf';
+                    resumeError.style.display = 'block';
+                    uploadLabel.textContent = 'Загрузить резюме';
+                    this.value = ''; // Очистить выбор
+                    if (resumeFormatHint) resumeFormatHint.style.display = 'block';
+                    return;
+                }
+
+                // Проверка размера
+                if (file.size > MAX_FILE_SIZE) {
+                    resumeError.textContent = 'Файл слишком большой. Максимум 5 МБ.';
+                    resumeError.style.display = 'block';
+                    uploadLabel.textContent = 'Загрузить резюме';
+                    this.value = '';
+                    if (resumeFormatHint) resumeFormatHint.style.display = 'block';
+                    return;
+                }
+
+                uploadLabel.textContent = fileName;
+                if (resumeFormatHint) resumeFormatHint.style.display = 'none';
+                if (resumeError) resumeError.style.display = 'none';
+
+            } else {
+                uploadLabel.textContent = 'Загрузить резюме';
+                if (resumeFormatHint) resumeFormatHint.style.display = 'block';
+            }
+        });
+    }
+
+    // Валидация и отправка формы
     registrationForm.addEventListener('submit', async (e) => {
         e.preventDefault();
 
-        // Проверка файла
-        const fileInput = document.querySelector('.file-input');
-        const resumeError = document.querySelector('.form-resume .error-message');
-
         let isValid = true;
 
+        // Проверка файла
         if (!fileInput || !fileInput.files.length) {
             if (resumeError) {
                 resumeError.textContent = 'Пожалуйста, прикрепите резюме';
@@ -124,11 +168,25 @@ document.addEventListener('DOMContentLoaded', function () {
             }
             isValid = false;
         } else {
-            if (resumeError) resumeError.style.display = 'none';
+            const file = fileInput.files[0];
+            const fileExtension = file.name.slice(file.name.lastIndexOf('.')).toLowerCase();
+
+            // Повторная проверка расширения и размера
+            if (!allowedExtensions.includes(fileExtension)) {
+                resumeError.textContent = 'Разрешены только .doc, .docx или .pdf';
+                resumeError.style.display = 'block';
+                isValid = false;
+            } else if (file.size > MAX_FILE_SIZE) {
+                resumeError.textContent = 'Файл слишком большой. Максимум 5 МБ.';
+                resumeError.style.display = 'block';
+                isValid = false;
+            } else {
+                if (resumeError) resumeError.style.display = 'none';
+            }
         }
 
-        // Проверка полей
-        if (validateForm(registrationForm)) {
+        // Проверка остальных полей
+        if (validateForm(registrationForm) && isValid) {
             const formData = new FormData(registrationForm);
             formData.append('submittedAt', new Date().toISOString());
 
@@ -146,8 +204,15 @@ document.addEventListener('DOMContentLoaded', function () {
                     document.querySelector('.vacancy-form').style.display = 'none';
                     successPopup.style.display = 'block';
                     if (loader) loader.style.display = 'none';
+
+                    // Сброс формы
                     registrationForm.reset();
                     clearErrors();
+
+                    // Сбросим текст и подсказку
+                    if (uploadLabel) uploadLabel.textContent = 'Загрузить резюме';
+                    if (resumeFormatHint) resumeFormatHint.style.display = 'block';
+                    if (resumeError) resumeError.style.display = 'none'; // важно!
                 } else {
                     alert('Ошибка: ' + response.status);
                 }
@@ -237,7 +302,7 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     // Умная очистка ошибок при вводе
-    document.querySelectorAll('.contactForm input, .registrationForm input').forEach(input => {
+    document.querySelectorAll('.contactForm input, .registrationForm input, .file-input input').forEach(input => {
         input.addEventListener('input', function () {
             const errorDiv = this.closest('.form-group')?.querySelector('.error-message');
             if (errorDiv) {
@@ -352,7 +417,6 @@ document.addEventListener('DOMContentLoaded', function () {
     if (window.pageYOffset > scrollThreshold) {
         scrollToTopBtn.classList.add('show');
     }
-
 
     // wow.js
     new WOW({

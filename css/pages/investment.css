@@ -153,7 +153,7 @@ body {
     position: absolute;
     top: 250px;
     right: 0;
-    z-index: 10;
+    z-index: 9;
 }
 
 .investment-sweet2 {
@@ -433,7 +433,7 @@ body {
     line-height: 110%;
     letter-spacing: -0.05em;
     color: rgba(255, 255, 255, 0.1);
-    margin-top: -75px;
+    margin-top: -50px;
     z-index: 10;
 }
 
@@ -451,8 +451,14 @@ body {
     display: flex;
 }
 
+.rules-reason {
+    width: 100%;
+    max-width: 231px;
+}
+
 .rules-icon {
-    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .rules-reason-text {
@@ -461,12 +467,12 @@ body {
     line-height: 120%;
     letter-spacing: -0.02em;
     color: rgba(255, 255, 255, 0.5);
+    padding: 10px 0 0 0;
     max-width: 214px;
-    margin-top: 10px;
-    border-top: 1px solid rgba(255, 255, 255, 0.2);
+
 }
 
-.rules-reason-text:nth-child(2) {
+.rules-reason.rul {
     margin: 0 10px;
 }
 
@@ -889,7 +895,7 @@ body {
         position: absolute;
         top: 60px;
         right: 0;
-        z-index: 10;
+        z-index: 9;
     }
 
     .investment-sweet3 {
@@ -897,7 +903,7 @@ body {
         position: absolute;
         top: -660px;
         right: 0;
-        z-index: 10;
+        z-index: 9;
     }
 
     .btn-investment-consultation-action {

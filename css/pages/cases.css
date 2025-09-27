@@ -96,6 +96,7 @@ body {
     margin-bottom: 100px;
     z-index: 10;
     position: relative;
+    overflow-x: hidden;
 }
 
 .cases-card-list {
@@ -166,6 +167,11 @@ body {
 @media screen and (max-width: 1400px) {
     .cases-container {
         padding-right: 0;
+        padding-left: 0;
+    }
+
+    .cases-card-title, .cases-text {
+        margin-left: 20px;
     }
 
     .cases-card-text {
@@ -178,6 +184,7 @@ body {
         scrollbar-width: none;
         -ms-overflow-style: none;
         padding-right: 20px;
+        padding-left: 20px;
     }
 
     .cases-sweet {
@@ -218,7 +225,7 @@ body {
 /*580-767*/
 @media screen and (max-width: 767px) {
     .cases-container {
-        padding: 60px 0 0 20px;
+        padding: 60px 0 0 0;
     }
 
     .cases-title {
@@ -256,7 +263,7 @@ body {
 
     .cases-card-text.cac {
         display: flex;
-        margin-top: 30px;
+        margin: 30px 0 0 20px;
     }
 
     .cases-card-text {

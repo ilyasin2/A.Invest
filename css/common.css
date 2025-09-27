@@ -159,7 +159,7 @@ input.invalid {
 
 .btn-close-popup {
     position: absolute;
-    top: -10px;
+    top: 10px;
     right: 10px;
     background: none;
     border: none;
@@ -239,18 +239,30 @@ input.invalid {
     cursor: pointer;
 }
 
+/*.file-input {*/
+/*    display: none;*/
+/*}*/
+
 .file-input {
-    display: none;
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+    width: 0;
+    height: 0;
 }
 
 .upload-label {
-    font-family: 'Inter-SemiBold', sans-serif;
-    font-size: 15px;
-    line-height: 120%;
-    letter-spacing: -0.02em;
-    text-decoration-line: underline;
-    color: #FFFFFF;
+    display: block;
+    color: #FFFFFF;;
     cursor: pointer;
+    font-size: 15px;
+    max-width: 100%;
+    text-decoration-line: underline;
+    text-overflow: ellipsis;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+    overflow: auto;
+    box-sizing: border-box;
 }
 
 #resumeError {

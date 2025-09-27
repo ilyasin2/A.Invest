@@ -333,13 +333,43 @@ body {
     cursor: zoom-in;
 }
 
-img.mfp-img {
-    border-radius: 50%;
-}
-
 .mfp-figure:after {
     content: none;
 }
+
+.mfp-image-holder .mfp-content {
+    border-radius: 20px !important;
+    max-width: 95% !important;
+    max-height: 95% !important;
+}
+
+.mfp-figure {
+    border-radius: 20px !important;
+    background: #fff !important;
+}
+
+.mfp-img {
+    border-radius: 20px !important;
+}
+
+.mfp-bottom-bar {
+    border-radius: 20px !important;
+    margin-top: -6px !important;
+}
+
+img.mfp-img {
+    padding: 0;
+    max-height: 600px !important;
+}
+
+.mfp-image-holder .mfp-close, .mfp-iframe-holder .mfp-close {
+    top: -40px;
+}
+
+.mfp-counter {
+    top: 10px;
+}
+
 
 .specific-photo {
     max-width: 1440px;

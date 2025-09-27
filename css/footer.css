@@ -58,6 +58,7 @@
 
 .footer-logo {
     margin-top: 85px;
+    max-width: 101px;
     transition: transform 0.3s ease;
 }
 
