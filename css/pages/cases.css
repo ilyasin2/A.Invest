@@ -251,6 +251,7 @@ body {
     .cases-title {
         text-align: left;
         margin-bottom: 60px;
+        margin-left: 20px;
     }
 
     .cases-card-title {
